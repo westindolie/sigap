@@ -2,7 +2,7 @@
 // pengetahuan bersumber yang dikirim aplikasi (Pedoman Ditjen PKH 2023, Permentan 14/2024, USGS).
 // Kunci GEMINI_API_KEY hanya di server. Status cek tetap ditentukan aturan di HP, bukan oleh model.
 
-export const GEMINI_DEFAULT_MODEL = 'gemini-2.5-flash';
+export const GEMINI_DEFAULT_MODEL = 'gemini-flash-latest';
 const ENDPOINT = 'https://generativelanguage.googleapis.com/v1beta/models/';
 
 const MAX_Q = 300;
@@ -85,14 +85,13 @@ export async function askGemini(input, { apiKey, model = GEMINI_DEFAULT_MODEL, f
         contents: [{ role: 'user', parts: [{ text: prompt(input) }] }],
         generationConfig: {
           temperature: 0.2,
-          maxOutputTokens: 400,
+          maxOutputTokens: 2048, // termasuk token berpikir pada model baru
           responseMimeType: 'application/json',
           responseSchema: {
             type: 'OBJECT',
             properties: { answer: { type: 'STRING' }, sources: { type: 'ARRAY', items: { type: 'STRING' } } },
             required: ['answer', 'sources'],
           },
-          thinkingConfig: { thinkingBudget: 0 },
         },
       }),
     });

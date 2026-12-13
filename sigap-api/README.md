@@ -25,7 +25,7 @@ Base URL MAGMA: `https://vsi.esdm.go.id/data` (dicek 11 Des 2026).
 ## Deploy (Vercel atau server Node mana pun)
 - Vercel: `api/index.js` + `vercel.json`. Isi env var `MAGMA_BASE_URL`, `MAGMA_APP_ID`, `MAGMA_SECRET_KEY`,
   `MAGMA_TOKEN`, `MAGMA_TOKEN_EXPIRES_AT` di dashboard/CLI Vercel, bukan di file.
-  Opsional untuk Tanya AI daring: `GEMINI_API_KEY` (dan `GEMINI_MODEL`, bawaan `gemini-2.5-flash`).
+  Opsional untuk Tanya AI daring: `GEMINI_API_KEY` (dan `GEMINI_MODEL`, bawaan `gemini-flash-latest`).
 - Produksi: https://sigap-api-six.vercel.app (Vercel, framework null; server.mjs sengaja di scripts/ supaya Vercel tidak salah deteksi)
 - Pengganti open source: `node scripts/server.mjs` di VPS/Docker mana pun (pakai reverse proxy HTTPS).
 
