@@ -26,7 +26,6 @@ class _AddState extends ConsumerState<AddKandangScreen> {
   int _step = 0;
   final _map = MapController();
   final _nama = TextEditingController();
-  final _pny = TextEditingController();
   late LatLng _point;
   StatusLookup? _info;
   bool _busy = false;
@@ -44,7 +43,6 @@ class _AddState extends ConsumerState<AddKandangScreen> {
     final last = app.kandang.isEmpty ? null : app.kandang.last;
     // Titik awal: kandang terakhir, atau lereng selatan Merapi (skenario demo PRD).
     _point = last == null ? const LatLng(-7.587, 110.442) : LatLng(last.lat, last.lng);
-    _pny.text = app.penyuluh;
     _lookup();
   }
 
@@ -52,7 +50,6 @@ class _AddState extends ConsumerState<AddKandangScreen> {
   void dispose() {
     _deb?.cancel();
     _nama.dispose();
-    _pny.dispose();
     super.dispose();
   }
 
@@ -112,7 +109,6 @@ class _AddState extends ConsumerState<AddKandangScreen> {
       lng: _point.longitude,
       ternak: ternak,
       status: _info?.status,
-      penyuluhBaru: _pny.text,
     );
     if (!mounted) return;
     setState(() {
@@ -334,14 +330,6 @@ class _AddState extends ConsumerState<AddKandangScreen> {
                 const Expanded(child: Text('Total ternak', style: TextStyle(fontSize: 17, fontWeight: FontWeight.w500))),
                 Text('$total ekor', style: const TextStyle(fontSize: 20, fontWeight: FontWeight.w700, color: C.bata)),
               ]),
-            ),
-            const SizedBox(height: 20),
-            TextField(
-              controller: _pny,
-              keyboardType: TextInputType.phone,
-              inputFormatters: [FilteringTextInputFormatter.allow(RegExp(r'[0-9+ ]'))],
-              style: const TextStyle(fontSize: 18),
-              decoration: const InputDecoration(labelText: 'Nomor penyuluh (opsional)', hintText: '08xx xxxx xxxx'),
             ),
           ],
         ),

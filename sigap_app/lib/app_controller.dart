@@ -96,7 +96,6 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
   bool notifOn = true;
   bool? notifGranted;
   bool? locationGranted;
-  String penyuluh = '';
 
   /// Mode simulasi: kode gunung -> level paksa. Hanya di memori (PRD).
   bool simUnlocked = false;
@@ -117,7 +116,6 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
     onboarded = await store.getSetting('onboarded') == '1';
     bigText = await store.getSetting('big_text') == '1';
     notifOn = await store.getSetting('notif_on') != '0';
-    penyuluh = await store.getSetting('penyuluh') ?? '';
     simUnlocked = await store.getSetting('sim_unlocked') == '1';
     kandang = await kandangRepo.all();
     statuses = await store.statusCache();
@@ -399,7 +397,6 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
     required double lng,
     required List<Ternak> ternak,
     KandangStatus? status,
-    String? penyuluhBaru,
   }) async {
     final id = await kandangRepo.add(
         nama: nama, lat: lat, lng: lng, ternak: ternak, gunungKode: status?.volcanoCode);
@@ -408,10 +405,6 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
       await store.putStatus(id, status);
       final r = evaluate(id, status, simulated: sim);
       await kandangRepo.saveDecision(id, r.decision.label);
-    }
-    if (penyuluhBaru != null && penyuluhBaru.trim().isNotEmpty) {
-      penyuluh = penyuluhBaru.trim();
-      await store.setSetting('penyuluh', penyuluh);
     }
     kandang = await kandangRepo.all();
     await _updateWatch();
@@ -533,12 +526,6 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
     notifOn = v;
     await store.setSetting('notif_on', v ? '1' : '0');
     if (v && notifGranted != true) notifGranted = await notif.requestPermission();
-    notifyListeners();
-  }
-
-  Future<void> setPenyuluh(String v) async {
-    penyuluh = v.trim();
-    await store.setSetting('penyuluh', penyuluh);
     notifyListeners();
   }
 

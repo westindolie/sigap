@@ -203,12 +203,12 @@ class _MapState extends ConsumerState<ShelterMapScreen> {
             ),
           ]),
         ),
-        _sheet(context, app.penyuluh, s, r?.status.dangerSector),
+        _sheet(context, s, r?.status.dangerSector),
       ]),
     );
   }
 
-  Widget _sheet(BuildContext context, String penyuluh, ShelterOption? s, [String? sektor]) {
+  Widget _sheet(BuildContext context, ShelterOption? s, [String? sektor]) {
     final route = _route;
     return Container(
       decoration: const BoxDecoration(
@@ -219,7 +219,7 @@ class _MapState extends ConsumerState<ShelterMapScreen> {
       padding: EdgeInsets.fromLTRB(24, 14, 24, 14 + MediaQuery.of(context).padding.bottom),
       child: s == null
           ? _loaded
-              ? _kosong(context, penyuluh)
+              ? _kosong(context)
               : const SizedBox(height: 80, child: Center(child: CircularProgressIndicator()))
           : Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
               Text(_sel == 0 ? 'Terdekat di luar bahaya' : 'Penampungan pilihan',
@@ -261,8 +261,8 @@ class _MapState extends ConsumerState<ShelterMapScreen> {
               const SizedBox(height: 14),
               Row(children: [
                 IconButton.filled(
-                  tooltip: 'Hubungi penyuluh',
-                  onPressed: () => callNumber(context, penyuluh),
+                  tooltip: 'Kontak darurat',
+                  onPressed: () => showKontak(context),
                   style: IconButton.styleFrom(backgroundColor: C.pucat, foregroundColor: C.bata, minimumSize: const Size(58, 58)),
                   icon: const Icon(Icons.call_rounded),
                 ),
@@ -273,17 +273,17 @@ class _MapState extends ConsumerState<ShelterMapScreen> {
     );
   }
 
-  Widget _kosong(BuildContext context, String penyuluh) =>
+  Widget _kosong(BuildContext context) =>
       Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.stretch, children: [
         const Text('Belum ada data penampungan di wilayah ini',
             style: TextStyle(fontSize: 21, fontWeight: FontWeight.w700)),
         const SizedBox(height: 8),
-        const Text('Tanyakan lokasi penampungan terdekat ke BPBD atau penyuluh setempat.',
+        const Text('Tanyakan lokasi penampungan terdekat ke BPBD setempat atau layanan darurat 112.',
             style: TextStyle(fontSize: 16, color: C.redup)),
         const SizedBox(height: 14),
-        FilledButton(onPressed: () => callNumber(context, penyuluh), child: const Text('Hubungi Penyuluh')),
+        FilledButton(onPressed: () => showKontak(context), child: const Text('Kontak darurat')),
         const SizedBox(height: 8),
-        OutlinedButton(onPressed: () => callNumber(context, '112'), child: const Text('Darurat 112')),
+        OutlinedButton(onPressed: () => telepon(kontak112.nomor), child: const Text('Darurat 112')),
       ]);
 
   Widget _dot(String t, Color c) => Padding(

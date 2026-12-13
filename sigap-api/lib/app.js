@@ -9,6 +9,7 @@ import { fetchLatestQuake, withDistance, QUAKE_TTL_MS } from './bmkg.js';
 import { fetchRecentQuakes, quakesNear, fetchWarnings, warningsAt, parseSiWeekly, findWeekly, SI_WEEKLY_CAP } from './cadangan.js';
 
 const MIN_MS = 60 * 1000;
+import { askGemini, parseTanya, GEMINI_DEFAULT_MODEL } from './gemini.js';
 import { parseLatLng, parseVolcanoCode, parseIntInRange, parseCameraId, parseUuid, BadRequest } from './validate.js';
 
 class NotFound extends Error {
@@ -31,6 +32,29 @@ function createRateLimiter(limitPerMin, now) {
     h.count += 1;
     return h.count <= limitPerMin;
   };
+}
+
+async function readJson(req) {
+  if (req.body !== undefined && req.body !== null) {
+    if (typeof req.body === 'object' && !Buffer.isBuffer(req.body)) return req.body;
+    try {
+      return JSON.parse(String(req.body));
+    } catch {
+      throw new BadRequest('Isi permintaan harus JSON');
+    }
+  }
+  const chunks = [];
+  let size = 0;
+  for await (const c of req) {
+    size += c.length;
+    if (size > 32 * 1024) throw Object.assign(new Error('Isi permintaan terlalu besar'), { status: 413 });
+    chunks.push(c);
+  }
+  try {
+    return JSON.parse(Buffer.concat(chunks).toString('utf8'));
+  } catch {
+    throw new BadRequest('Isi permintaan harus JSON');
+  }
 }
 
 function clientIp(req) {
@@ -71,6 +95,8 @@ export function createApp({ env = process.env, fetchImpl, now = () => Date.now()
   const cache = createCache({ now });
   const svc = createService({ magma, cache, now });
   const allow = createRateLimiter(Number(env.RATE_LIMIT_PER_MIN) || 60, now);
+  const allowAi = createRateLimiter(Number(env.AI_RATE_LIMIT_PER_MIN) || 10, now);
+  const geminiModel = env.GEMINI_MODEL || GEMINI_DEFAULT_MODEL;
   const startedAt = now();
 
   // Tolak kode yang tidak ada di daftar gunung (cache) sebelum menghubungi MAGMA,
@@ -94,7 +120,12 @@ export function createApp({ env = process.env, fetchImpl, now = () => Date.now()
       cache: 0,
       run: async () => ({
         body: {
-          data: { ok: true, uptime_s: Math.round((now() - startedAt) / 1000), magma: magma.info() },
+          data: {
+            ok: true,
+            uptime_s: Math.round((now() - startedAt) / 1000),
+            magma: magma.info(),
+            ai: { configured: Boolean(env.GEMINI_API_KEY), model: geminiModel },
+          },
           meta: buildMeta([], now()),
         },
       }),
@@ -305,10 +336,25 @@ export function createApp({ env = process.env, fetchImpl, now = () => Date.now()
   async function handle(req, res, pathOverride) {
     try {
       if (req.method === 'OPTIONS') {
-        res.setHeader('Access-Control-Allow-Methods', 'GET, OPTIONS');
+        res.setHeader('Access-Control-Allow-Methods', 'GET, POST, OPTIONS');
         res.setHeader('Access-Control-Allow-Headers', 'Accept, Content-Type');
         res.statusCode = 204;
         return res.end();
+      }
+      const url = new URL(req.url, 'http://localhost');
+      const path = (pathOverride ?? url.pathname).replace(/\/+$/, '') || '/';
+      if (req.method === 'POST' && path === '/api/tanya') {
+        if (!allowAi(clientIp(req))) {
+          throw Object.assign(new Error('Terlalu banyak pertanyaan, coba lagi sebentar'), { status: 429, retryAfterS: 60 });
+        }
+        const input = parseTanya(await readJson(req));
+        const out = await askGemini(input, { apiKey: env.GEMINI_API_KEY, model: geminiModel, fetchImpl: fetchImpl ?? globalThis.fetch });
+        return sendJson(
+          res,
+          200,
+          { data: out, meta: { source: 'Gemini (Google), dari Pedoman Ditjen PKH 2023, Permentan 14/2024, USGS', fetched_at: new Date(now()).toISOString() } },
+          { cacheSeconds: 0 },
+        );
       }
       if (req.method !== 'GET') {
         throw Object.assign(new Error('Hanya metode GET yang didukung'), { status: 405 });
@@ -316,8 +362,6 @@ export function createApp({ env = process.env, fetchImpl, now = () => Date.now()
       if (!allow(clientIp(req))) {
         throw Object.assign(new Error('Terlalu banyak permintaan, coba lagi sebentar'), { status: 429, retryAfterS: 60 });
       }
-      const url = new URL(req.url, 'http://localhost');
-      const path = (pathOverride ?? url.pathname).replace(/\/+$/, '') || '/';
       for (const route of routes) {
         const m = path.match(route.re);
         if (!m) continue;

@@ -37,22 +37,6 @@ IconData topicIcon(String t) => switch (t) {
       _ => Icons.chat_rounded,
     };
 
-String _waNumber(String n) {
-  var d = n.replaceAll(RegExp(r'[^\d]'), '');
-  if (d.startsWith('0')) d = '62${d.substring(1)}';
-  return d;
-}
-
-Future<void> openWhatsApp(BuildContext context, String number) async {
-  final w = _waNumber(number);
-  if (w.isEmpty) {
-    ScaffoldMessenger.of(context)
-        .showSnackBar(const SnackBar(content: Text('Nomor petugas belum diisi. Isi di Pengaturan.')));
-    return;
-  }
-  await launchUrl(Uri.parse('https://wa.me/$w'), mode: LaunchMode.externalApplication);
-}
-
 // ====================================================================
 // C1-C3, C6: chat
 // ====================================================================
@@ -142,7 +126,7 @@ class _ChatState extends State<_Chat> {
   Future<void> _tap(QuickReply r) async {
     switch (r.action) {
       case 'call':
-        await callNumber(context, widget.app.penyuluh);
+        await showKontak(context, utama: kontakPkh);
       case 'add':
         await Navigator.pushNamed(context, '/add');
         if (mounted && chat.kandangId == null && widget.app.worst != null) {
@@ -245,6 +229,15 @@ class _ChatState extends State<_Chat> {
                 ),
               ),
             ),
+            if (chat.thinking)
+              const Padding(
+                padding: EdgeInsets.fromLTRB(18, 2, 18, 6),
+                child: Row(children: [
+                  SizedBox(width: 16, height: 16, child: CircularProgressIndicator(strokeWidth: 2, color: C.bata)),
+                  SizedBox(width: 10),
+                  Text('SIGAP sedang mencari jawaban...', style: TextStyle(fontSize: 15, color: C.redup)),
+                ]),
+              ),
             _Replies(replies: chat.replies, onTap: _tap, busy: chat.busy),
             _InputBar(controller: _input, onSend: _send),
           ]),
@@ -413,6 +406,14 @@ class MessageView extends StatelessWidget {
         final src = (m.payload['src'] as List?)?.cast<String>() ?? const [];
         return _Bubble(
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            if (m.payload['ai'] == true) ...[
+              const Row(children: [
+                Icon(Icons.auto_awesome_rounded, size: 15, color: C.bata),
+                SizedBox(width: 4),
+                Text('Dijawab AI (Gemini) dari panduan', style: TextStyle(fontSize: 13, fontWeight: FontWeight.w600, color: C.bata)),
+              ]),
+              const SizedBox(height: 4),
+            ],
             Text(m.text, style: const TextStyle(fontSize: 17, height: 1.4)),
             if (src.isNotEmpty) ...[
               const SizedBox(height: 6),
@@ -524,7 +525,7 @@ class ResultCardView extends StatelessWidget {
             // Tombol hubungi petugas ada di setiap kartu hasil (PRD guardrail).
             FilledButton.icon(
               style: FilledButton.styleFrom(backgroundColor: status == Status.darurat ? C.merah : C.bata),
-              onPressed: () => callNumber(context, app.penyuluh),
+              onPressed: () => showKontak(context, utama: p['topic'] == 'evakuasi' ? kontak112 : kontakPkh),
               icon: const Icon(Icons.call_rounded),
               label: Text(p['topic'] == 'mati_hilang' ? 'Lapor ke petugas' : 'Hubungi petugas'),
             ),
@@ -587,7 +588,6 @@ class EmergencyScreen extends AppView {
 
   @override
   Widget buildView(BuildContext context, AppController app) {
-    final n = app.penyuluh;
     const white = TextStyle(color: Colors.white);
     return Scaffold(
       backgroundColor: C.merah,
@@ -612,25 +612,29 @@ class EmergencyScreen extends AppView {
           const SizedBox(height: 20),
           FilledButton.icon(
             style: FilledButton.styleFrom(backgroundColor: Colors.white, foregroundColor: C.merah, minimumSize: const Size.fromHeight(60)),
-            onPressed: () => callNumber(context, n),
+            onPressed: () => telepon(kontakPkh.nomor),
             icon: const Icon(Icons.call_rounded),
-            label: const Text('Telepon petugas', style: TextStyle(fontSize: 19, fontWeight: FontWeight.w700)),
+            label: const Text('Telepon Crisis Center PKH', style: TextStyle(fontSize: 19, fontWeight: FontWeight.w700)),
           ),
           const SizedBox(height: 10),
           OutlinedButton.icon(
             style: OutlinedButton.styleFrom(
                 foregroundColor: Colors.white, side: const BorderSide(color: Colors.white, width: 2), minimumSize: const Size.fromHeight(56)),
-            onPressed: () => openWhatsApp(context, n),
+            onPressed: () => whatsapp(kontakPkh.nomor),
             icon: const Icon(Icons.chat_rounded),
             label: const Text('WhatsApp', style: TextStyle(fontSize: 18)),
           ),
           const SizedBox(height: 6),
-          Text(n.isEmpty ? 'Nomor penyuluh atau petugas belum diisi (Pengaturan).' : 'Ke penyuluh/petugas: $n',
+          Text('Crisis Center Ditjen PKH: ${tampilNomor(kontakPkh.nomor)}',
               textAlign: TextAlign.center, style: white.copyWith(fontSize: 14)),
           TextButton.icon(
-            onPressed: () => launchUrl(Uri(scheme: 'tel', path: '112')),
+            onPressed: () => telepon(kontak112.nomor),
             icon: const Icon(Icons.local_phone_rounded, color: Colors.white),
             label: Text('Darurat umum 112', style: white.copyWith(fontSize: 17, fontWeight: FontWeight.w600)),
+          ),
+          TextButton(
+            onPressed: () => showKontak(context),
+            child: Text('Nomor darurat lain', style: white.copyWith(fontSize: 16, decoration: TextDecoration.underline)),
           ),
           const SizedBox(height: 14),
           Text('Selama menunggu', style: white.copyWith(fontSize: 19, fontWeight: FontWeight.w700)),

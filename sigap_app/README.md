@@ -30,7 +30,7 @@ HP (Flutter)  --HTTPS-->  SIGAP API (proxy, ../sigap-api)  --token-->  MAGMA API
 | P1 | Peringatan "Jangan Naik" (GPS, mendekat > 200 m) | `features/warning/`, `app_controller.dart` |
 | P1 | Panduan hujan abu (VONA) | `features/detail/detail_screen.dart` |
 | P1 | Mode offline (cache + data cadangan) | `core/db.dart`, `data/magma_repository.dart` |
-| P1 | Tanya SIGAP (chat cek kondisi ternak, luring) | `features/tanya_sigap/`, `assets/ai/` |
+| P1 | Tanya SIGAP (chat cek kondisi ternak, Gemini saat daring, luring tetap jalan) | `features/tanya_sigap/`, `assets/ai/` |
 
 Mode simulasi: Pengaturan, ketuk "Tentang SIGAP" 7 kali, pilih gunung dan level.
 Semua layar menampilkan pita oranye "MODE SIMULASI" selama aktif.

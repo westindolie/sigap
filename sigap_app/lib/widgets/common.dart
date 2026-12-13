@@ -6,6 +6,8 @@ import '../core/theme.dart';
 import '../domain/checklist.dart' show decisionText;
 import '../domain/risk_engine.dart';
 
+export 'kontak.dart';
+
 /// "2026-12-13" -> "13 Des".
 String fmtTanggal(String iso) {
   final t = DateTime.tryParse(iso);
@@ -246,12 +248,3 @@ class TriangleClipper extends CustomClipper<Path> {
 const disclaimer =
     'SIGAP bukan peringatan resmi. Ikuti arahan PVMBG dan BPBD.';
 
-Future<void> callNumber(BuildContext context, String number) async {
-  final n = number.replaceAll(RegExp(r'[^\d+]'), '');
-  if (n.isEmpty) {
-    ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('Nomor penyuluh belum diisi. Isi di Pengaturan.')));
-    return;
-  }
-  await launchUrl(Uri(scheme: 'tel', path: n));
-}

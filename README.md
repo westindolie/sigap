@@ -14,7 +14,7 @@ bersiap, dipindahkan, atau ditinggalkan, dihitung dari lokasi kandang dan status
 | GitHub Releases | APK rilis per arsitektur. Untuk HP modern pakai `arm64-v8a` |
 | `THIRD_PARTY.md` | Komponen pihak ketiga dan lisensinya |
 
-## Fitur (versi 1.5.3)
+## Fitur (versi 1.6.0)
 
 | Fitur | Catatan |
 |---|---|
@@ -22,8 +22,9 @@ bersiap, dipindahkan, atau ditinggalkan, dihitung dari lokasi kandang dan status
 | Zona KRB dan kerentanan gerakan tanah per kandang, laporan gerakan tanah terdekat | API MAGMA |
 | Foto terbaru puncak (CCTV, IRCAM, termal) | API MAGMA, foto terakhir tersimpan untuk luring |
 | Checklist tindakan, peta penampungan dan rute, peringatan "Jangan Naik" | Data penampungan masih contoh |
-| Tanya SIGAP: chat cek ternak, kandang, pakan dan air, evakuasi, ternak mati atau hilang | Luring, aturan di perangkat, setiap jawaban bersumber [U]/[P]/[R] |
+| Tanya SIGAP: chat cek ternak, kandang, pakan dan air, evakuasi, ternak mati atau hilang | Ada internet: pertanyaan bebas dijawab Gemini lewat server, hanya dari poin bersumber [U]/[P]/[R]. Tanpa internet: jawaban dari poin di perangkat |
 | Notifikasi abu (VONA) dan pengingat cek ulang hari ke-1, 3, 7, 10, 14, 21 | Status dicek saat aplikasi dibuka |
+| Kontak darurat tetap: 112, Damkar 113, Basarnas 115, BNPB 117, Crisis Center Ditjen PKH, Layanan Informasi Ditjen PKH | Tidak perlu diisi peternak |
 | Sumber tambahan: CAP MAGMA publik, BMKG (gempa, peringatan dini), Smithsonian/USGS | Tidak mengubah status resmi |
 
 ## Arsitektur
@@ -32,14 +33,14 @@ bersiap, dipindahkan, atau ditinggalkan, dihitung dari lokasi kandang dan status
 HP (Flutter) --HTTPS--> SIGAP API (https://sigap-api-six.vercel.app) --token--> MAGMA API (PVMBG)
 ```
 
-Kredensial MAGMA hanya ada di server (ketentuan panitia: request MAGMA dari backend).
+Kredensial MAGMA dan kunci Gemini hanya ada di server (ketentuan panitia: request MAGMA dari backend).
 APK tidak memuat App ID, Secret Key, ataupun token.
 
 ## Menjalankan
 
 - API: `cd sigap-api; npm test; node scripts/server.mjs` (butuh Node >= 22, kredensial lewat `.env`, lihat README API).
 - Aplikasi: `cd sigap_app; flutter pub get; flutter test; flutter build apk --release --split-per-abi`.
-- Pasang APK: `adb install -r SIGAP-1.5.3-arm64-v8a-release.apk`.
+- Pasang APK: `adb install -r SIGAP-1.6.0-arm64-v8a-release.apk`.
 
 ## Demo cepat untuk juri
 

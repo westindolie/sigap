@@ -132,9 +132,8 @@ class WarningScreen extends AppView {
                                   width: 1.5,
                                 ),
                               ),
-                              onPressed: () =>
-                                  callNumber(context, app.penyuluh),
-                              child: const Text('Hubungi Penyuluh'),
+                              onPressed: () => telepon(kontak112.nomor),
+                              child: const Text('Telepon Darurat 112'),
                             ),
                           ],
                         ),

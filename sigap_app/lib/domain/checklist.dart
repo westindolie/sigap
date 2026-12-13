@@ -5,7 +5,7 @@ import 'risk_engine.dart' show Decision;
 const checklist = <int, List<String>>{
   1: [
     'Catat jumlah ternak',
-    'Simpan nomor penyuluh',
+    'Simpan nomor darurat (menu Kontak di Beranda)',
     'Kenali lokasi penampungan',
   ],
   2: [

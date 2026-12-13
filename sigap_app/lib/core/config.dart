@@ -19,7 +19,7 @@ class Config {
   /// Batas wilayah yang diterima endpoint my-location.
   static const minLat = -11.5, maxLat = 6.5, minLng = 94.5, maxLng = 141.5;
 
-  static const appVersion = '1.5.3';
+  static const appVersion = '1.6.0';
 
   /// Gerakan tanah: laporan dianggap "dekat" jika <= 25 km dari kandang dan terbit <= 30 hari.
   static const groundNearKm = 25.0;

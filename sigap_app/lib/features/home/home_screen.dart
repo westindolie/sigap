@@ -80,7 +80,7 @@ class HomeScreen extends AppView {
                   const SizedBox(width: 10),
                   _Quick(icon: Icons.checklist_rounded, title: 'Checklist', sub: 'tindakan', onTap: () => Navigator.pushNamed(context, '/detail', arguments: w.id)),
                   const SizedBox(width: 10),
-                  _Quick(icon: Icons.call_rounded, title: 'Kontak', sub: 'penyuluh', onTap: () => callNumber(context, app.penyuluh)),
+                  _Quick(icon: Icons.call_rounded, title: 'Kontak', sub: 'darurat', onTap: () => showKontak(context)),
                 ])),
                 const SizedBox(height: 14),
                 TanyaHomeCard(app: app),

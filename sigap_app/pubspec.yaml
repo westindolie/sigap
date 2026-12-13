@@ -1,7 +1,7 @@
 name: sigap_app
 description: "SIGAP: Sistem Informasi Gunung Api untuk Peternak. Peringatan dini dan evakuasi ternak berbasis MAGMA API."
 publish_to: 'none'
-version: 1.5.3+15
+version: 1.6.0+16
 
 environment:
   sdk: ^3.14.3

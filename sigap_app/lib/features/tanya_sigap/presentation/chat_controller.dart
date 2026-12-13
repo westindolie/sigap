@@ -334,7 +334,21 @@ class ChatController extends ChangeNotifier {
         ];
         return;
       }
-      // 4. Jawaban dari kartu lokal + tawaran cek terpandu.
+      // 4. Ada internet: Gemini menjawab, hanya dari poin pengetahuan bersumber.
+      //    Gagal, tanpa internet, atau di luar panduan: jawaban luring dari kartu lokal.
+      final ai = await _askAi(s);
+      if (ai != null) {
+        await _add('bot', 'text', {'text': _withStayAway(ai.$1), 'src': ai.$2, 'ai': true});
+        final t2 = route.topic;
+        if (t2 != null && rules.topics.containsKey(t2)) {
+          await _bot('Mau cek ${rules.topics[t2]!.label.toLowerCase()} sekarang?');
+          replies = [QuickReply('Mulai cek', 'topic:$t2', ReplyKind.primary), const QuickReply('Topik lain', 'topics')];
+        } else {
+          replies = topicReplies;
+        }
+        return;
+      }
+      // 5. Jawaban dari kartu lokal + tawaran cek terpandu.
       final topic = route.topic ?? route.answer?.topics.firstOrNull;
       if (route.answer != null) {
         await _bot(_withStayAway(route.answer!.text), src: [route.answer!.id]);
@@ -349,12 +363,43 @@ class ChatController extends ChangeNotifier {
         replies = topicReplies;
         return;
       }
-      // 5. Di luar tiga sumber: jujur.
+      // 6. Di luar tiga sumber: jujur.
       await _bot(_withStayAway('Saya belum punya panduan untuk itu. Silakan hubungi petugas.'));
       replies = [const QuickReply('Hubungi petugas', 'call', ReplyKind.primary), ...topicReplies];
     } finally {
       busy = false;
       notifyListeners();
+    }
+  }
+
+  /// Sedang menunggu jawaban AI (untuk indikator mengetik).
+  bool thinking = false;
+
+  Future<(String, List<String>)?> _askAi(String q) async {
+    final api = app.magma.api;
+    final r = kandangId == null ? null : app.result(kandangId!);
+    thinking = true;
+    notifyListeners();
+    try {
+      final out = await api.tanya(
+        q,
+        [for (final p in rules.kb.points.values) {'id': p.id, 'text': p.text}],
+        {
+          'volcano': ?r?.volcanoName,
+          'level': ?r?.level,
+          'decision': ?r?.decision.label,
+          'stay_away': stayAway,
+        },
+      );
+      final a = out['answer'];
+      final src = (out['sources'] as List?)?.map((e) => '$e').where(rules.kb.points.containsKey).toList() ?? const [];
+      // Penyaring yang sama dengan jawaban lokal; tanpa sumber sah tidak dipakai.
+      if (a is! String || a.trim().isEmpty || src.isEmpty || SafetyFilter.unsafe(a)) return null;
+      return (a.trim(), src);
+    } catch (_) {
+      return null; // luring atau server gangguan: pakai jawaban lokal
+    } finally {
+      thinking = false;
     }
   }
 

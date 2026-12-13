@@ -72,6 +72,22 @@ class ApiClient {
   Future<Map<String, dynamic>> warnings(double lat, double lng) =>
       _get('/api/warnings', {'lat': lat.toStringAsFixed(3), 'lng': lng.toStringAsFixed(3)});
 
+  /// `POST /api/tanya`: Tanya SIGAP daring (Gemini di server, kunci tidak di aplikasi).
+  /// Model hanya boleh menjawab dari [points]. Hasil `answer` null = tidak ada di panduan.
+  Future<Map<String, dynamic>> tanya(String q, List<Map<String, String>> points, Map<String, dynamic> context) async {
+    try {
+      final r = await _dio.post<Map<String, dynamic>>('/api/tanya',
+          data: {'q': q, 'points': points, 'context': context},
+          options: Options(
+              contentType: 'application/json',
+              sendTimeout: const Duration(seconds: 8),
+              receiveTimeout: const Duration(seconds: 15)));
+      return (r.data?['data'] as Map?)?.cast<String, dynamic>() ?? const {};
+    } on DioException {
+      throw const ApiException('Tanya AI tidak terjangkau', network: true);
+    }
+  }
+
   /// Teks dari alamat HTTPS publik lain (Smithsonian menolak IP server, jadi HP mengambil langsung).
   Future<String> text(String url) async {
     if (!url.startsWith('https://')) throw const ApiException('Alamat tidak aman');

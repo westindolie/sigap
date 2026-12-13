@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../app.dart';
@@ -37,33 +36,6 @@ class _SettingsState extends ConsumerState<SettingsScreen> {
     }
   }
 
-  Future<void> _editPenyuluh(AppController app) async {
-    final c = TextEditingController(text: app.penyuluh);
-    final v = await showDialog<String>(
-      context: context,
-      builder: (ctx) => AlertDialog(
-        title: const Text('Nomor penyuluh'),
-        content: TextField(
-          controller: c,
-          autofocus: true,
-          keyboardType: TextInputType.phone,
-          inputFormatters: [FilteringTextInputFormatter.allow(RegExp(r'[0-9+ ]'))],
-          style: const TextStyle(fontSize: 20),
-          decoration: const InputDecoration(hintText: '08xx xxxx xxxx'),
-        ),
-        actions: [
-          TextButton(onPressed: () => Navigator.pop(ctx), child: const Text('Batal')),
-          FilledButton(
-            style: FilledButton.styleFrom(minimumSize: const Size(96, 48)),
-            onPressed: () => Navigator.pop(ctx, c.text),
-            child: const Text('Simpan'),
-          ),
-        ],
-      ),
-    );
-    if (v != null) await app.setPenyuluh(v);
-  }
-
   void _language() => showDialog<void>(
         context: context,
         builder: (c) => AlertDialog(
@@ -96,8 +68,8 @@ class _SettingsState extends ConsumerState<SettingsScreen> {
                     trailing: Switch(value: app.bigText, onChanged: app.setBigText, activeTrackColor: C.bata)),
                 _row('Notifikasi status', 'Kabar saat bahaya naik',
                     trailing: Switch(value: app.notifOn, onChanged: app.setNotifOn, activeTrackColor: C.bata)),
-                _row('Nomor penyuluh', app.penyuluh.isEmpty ? 'Belum diisi' : app.penyuluh,
-                    trailing: const Icon(Icons.edit_rounded, color: C.bata), onTap: () => _editPenyuluh(app)),
+                _row('Kontak darurat', '112, Damkar, Basarnas, BNPB, Ditjen PKH',
+                    trailing: const Icon(Icons.call_rounded, color: C.bata), onTap: () => showKontak(context)),
               ]),
               if (app.simUnlocked) ...[
                 const SizedBox(height: 18),
