@@ -1,0 +1,277 @@
+{
+  "version": "1.0",
+  "sources": {
+    "U": "Rangkuman USGS: abu vulkanik dan ternak",
+    "P": "Pedoman Penanganan Ternak pada Bencana Gunungapi (Ditjen PKH, 2023)",
+    "R": "Permentan Nomor 14 Tahun 2024 tentang Penanganan Hewan pada Bencana Alam"
+  },
+  "cards": [
+    {
+      "id": "card_darurat",
+      "title": "Sambil menunggu petugas",
+      "steps": [
+        "Telepon petugas kesehatan hewan atau penyuluh sekarang.",
+        "Pisahkan ternak ini dari ternak yang sehat, jika aman dilakukan.",
+        "Jangan beri obat atau vitamin tanpa saran petugas.",
+        "Jangan kembali ke zona bahaya untuk menjemput ternak."
+      ],
+      "why": "Ternak roboh, patah, lumpuh, kejang, atau luka bakar harus diputuskan dokter hewan. Pengobatan dilakukan petugas di bawah penyeliaan dokter hewan.",
+      "src": [
+        "P-12",
+        "P-17",
+        "R:pasal-27",
+        "P-07"
+      ]
+    },
+    {
+      "id": "card_keselamatan",
+      "title": "Keselamatan dulu",
+      "steps": [
+        "Jangan kembali ke kandang untuk menjemput atau mengecek ternak.",
+        "Ikuti arahan petugas dan Posko PDB.",
+        "Laporkan jumlah ternak yang masih tertinggal ke petugas."
+      ],
+      "why": "Banyak warga kembali ke zona bahaya karena ternaknya belum dievakuasi. Keselamatan orang diutamakan.",
+      "src": [
+        "P-07",
+        "P-06",
+        "P-24",
+        "R:pasal-11"
+      ]
+    },
+    {
+      "id": "card_pisahkan_sakit",
+      "title": "Pisahkan ternak yang sakit",
+      "steps": [
+        "Pisahkan ternak yang sakit dari ternak yang sehat.",
+        "Laporkan ke petugas kesehatan hewan hari ini.",
+        "Vitamin dan obat hanya diberikan atas saran petugas."
+      ],
+      "why": "Ternak yang tidak mau makan, melamun, atau kotorannya berair perlu segera dipisahkan dan diperiksa petugas.",
+      "src": [
+        "P:SOP-penampungan-4e",
+        "P-15",
+        "P-17"
+      ]
+    },
+    {
+      "id": "card_stres_panas",
+      "title": "Tanda stres panas",
+      "steps": [
+        "Pindahkan ternak ke tempat teduh dan terlindung.",
+        "Pastikan air minum bersih selalu ada.",
+        "Cek ternak minimal dua kali sehari."
+      ],
+      "why": "Napas cepat terengah-engah, keluar air liur, lidah menjulur, dan bersuara gaduh adalah tanda stres panas.",
+      "src": [
+        "P:SOP-penampungan-4c",
+        "P-14"
+      ]
+    },
+    {
+      "id": "card_cek_ulang",
+      "title": "Cek ulang beberapa hari ke depan",
+      "steps": [
+        "Cek ternak lagi pada hari ke-1, 3, 7, 10, 14, dan 21 setelah hujan abu.",
+        "Perhatikan ternak muda dan ternak yang kurang sehat lebih teliti.",
+        "Laporkan ke petugas jika tanda yang sama muncul lagi."
+      ],
+      "why": "Dampak abu bisa muncul belakangan. Pada kasus Ruapehu 1995-96, domba mulai mati sembilan hari setelah hujan abu tipis.",
+      "src": [
+        "U-06",
+        "U-10",
+        "P-14"
+      ]
+    },
+    {
+      "id": "card_perbaiki_naungan",
+      "title": "Perbaiki naungan dan kekuatan kandang",
+      "steps": [
+        "Perbaiki atap atau naungan supaya ternak terlindung dari panas dan hujan.",
+        "Perkuat kandang supaya ternak tidak kabur.",
+        "Pisahkan ternak yang agresif."
+      ],
+      "visit": [
+        0,
+        1
+      ],
+      "why": "Kandang yang baik melindungi ternak dari panas, hujan, dan predator, serta tidak membuat ternak stres.",
+      "src": [
+        "P:SOP-penampungan-5b",
+        "P-05",
+        "P-16"
+      ]
+    },
+    {
+      "id": "card_bersihkan_kandang",
+      "title": "Bersihkan kandang dan tempat pakan dari abu",
+      "steps": [
+        "Bersihkan abu dari kandang, tempat pakan, dan tempat minum dengan air bersih.",
+        "Buang abu dan limbah jauh dari kandang.",
+        "Pakai masker dan alat pelindung saat membersihkan.",
+        "Rawat alat dan mesin pertanian lebih sering karena abu mudah merusaknya."
+      ],
+      "visit": [
+        0,
+        1
+      ],
+      "why": "Kandang, tempat pakan, dan tempat minum harus bersih. Abu bersifat kasar dan bisa merusak alat.",
+      "src": [
+        "P:SOP-penampungan-6",
+        "P-16",
+        "P-18",
+        "U-12"
+      ]
+    },
+    {
+      "id": "card_air_bersih",
+      "title": "Air minum bersih",
+      "steps": [
+        "Ganti air minum yang tercampur abu dengan air bersih.",
+        "Tutup tandon dan tempat minum.",
+        "Pastikan air minum selalu tersedia, terutama 24 sampai 36 jam pertama."
+      ],
+      "why": "Kekurangan air bersih adalah ancaman terbesar abu bagi ternak. Air minum tidak boleh mengandung bahan berbahaya.",
+      "src": [
+        "P:SOP-penampungan-4a",
+        "U-01",
+        "R:pasal-28",
+        "P-16"
+      ]
+    },
+    {
+      "id": "card_rumput_abu",
+      "title": "Jangan beri rumput berabu",
+      "steps": [
+        "Hentikan pemberian rumput atau pakan yang tertutup abu.",
+        "Jangan lepas ternak ke padang rumput yang tertutup abu.",
+        "Pakai pakan kering yang disimpan tertutup."
+      ],
+      "why": "Abu membawa fluor yang bisa meracuni ternak, walau lapisannya hanya sekitar 1 mm. Dampaknya bisa muncul beberapa hari kemudian.",
+      "src": [
+        "U-04",
+        "U-07",
+        "U-06",
+        "R:pasal-28"
+      ]
+    },
+    {
+      "id": "card_pakan_tertutup",
+      "title": "Simpan pakan kering tertutup",
+      "steps": [
+        "Simpan pakan kering di tempat tertutup.",
+        "Tutup tempat pakan saat abu masih turun.",
+        "Siapkan stok pakan kering sejak status Waspada.",
+        "Jika stok hampir habis, minta bantuan petugas."
+      ],
+      "why": "Jika abu merusak padang rumput, semua pakan harus dari pakan kering. Mendatangkan pakan saat bencana mahal dan sulit.",
+      "src": [
+        "U-07",
+        "U-08",
+        "R:pasal-8",
+        "R:pasal-28"
+      ]
+    },
+    {
+      "id": "card_persiapan_evakuasi",
+      "title": "Persiapan evakuasi mandiri",
+      "steps": [
+        "Tentukan titik kumpul yang mudah dijangkau dan rutenya.",
+        "Data dan tandai ternak (kalung, cat, atau tag telinga).",
+        "Cek kondisi ternak sebelum diangkut.",
+        "Siapkan alat angkut yang sesuai dan bersihkan dulu.",
+        "Siapkan surat keterangan kepemilikan ternak."
+      ],
+      "why": "Evakuasi yang disiapkan sebelum status naik lebih aman. Jika abu menutupi wilayah luas, evakuasi jadi sangat sulit.",
+      "src": [
+        "P:SOP-evakuasi-mandiri",
+        "P-08",
+        "P-13",
+        "U-09"
+      ]
+    },
+    {
+      "id": "card_evakuasi_jalan",
+      "title": "Selama dan sesudah perjalanan evakuasi",
+      "steps": [
+        "Naikkan ternak dengan tenang memakai rampa setinggi bak kendaraan.",
+        "Selama perjalanan, ikuti rambu evakuasi. Beri istirahat, pakan, dan air jika perjalanan lama.",
+        "Turunkan ternak secepatnya dengan lembut, lalu periksa tanda pincang atau cedera."
+      ],
+      "why": "Ternak yang panik atau cedera saat diangkut sulit ditangani. Ternak sakit atau luka harus segera mendapat pertolongan.",
+      "src": [
+        "P:SOP-evakuasi-mandiri",
+        "P-09",
+        "P-10",
+        "P-11"
+      ]
+    },
+    {
+      "id": "card_mati_hilang",
+      "title": "Ternak mati atau hilang",
+      "steps": [
+        "Jangan sentuh ternak mati tanpa alat pelindung diri.",
+        "Jangan kubur atau bakar sendiri. Laporkan ke petugas atau Posko, penanganannya diawasi dokter hewan.",
+        "Ternak hilang: catat jumlahnya, lalu laporkan ke petugas Pos Lapangan."
+      ],
+      "why": "Ternak mati dan hilang masuk pendataan resmi untuk bantuan.",
+      "src": [
+        "R:pasal-15-17",
+        "R:pasal-29",
+        "P-19",
+        "R-14"
+      ]
+    }
+  ],
+  "knowledge": [
+    {"id": "U-01", "topic": [ "pakan_air" ], "text": "Ancaman terbesar abu bagi ternak adalah kekurangan pakan dan air bersih, sehingga ternak dehidrasi dan kelaparan. Abu yang sedang turun maupun yang sudah mengendap sama-sama berbahaya, walau lapisannya tipis."},
+    {"id": "U-02", "topic": [ "ternak" ], "text": "Dampak lain abu: gangguan pernapasan, iritasi mata dan kulit, gigi dan kuku terkikis, penyumbatan pencernaan, dan keracunan fluor."},
+    {"id": "U-03", "topic": [ "ternak" ], "text": "Ternak yang merumput dekat tanah, seperti domba dan kambing, lebih terdampak abu dibanding sapi."},
+    {"id": "U-04", "topic": [ "pakan_air" ], "kw": [ "fluor", "tipis", "jauh" ], "text": "Fluor menempel pada abu halus yang bisa terbawa jauh dari gunung. Lapisan abu sekitar 1 mm pun bisa berbahaya. Ternak menelan fluor saat makan rumput yang bercampur abu dan tanah."},
+    {"id": "U-05", "topic": [ "ternak" ], "kw": [ "fluor", "keracunan" ], "text": "Tanda keracunan fluor jangka panjang: luka di hidung dan mulut, bulu rontok di sekitar mulut, kejang, dan gigi geraham bertonjolan sehingga sulit mengunyah."},
+    {"id": "U-06", "topic": [ "pakan_air", "ternak" ], "kw": [ "belakangan" ], "text": "Dampak abu bisa muncul belakangan. Pada kasus Ruapehu (Selandia Baru, 1995-96), domba mulai mati sembilan hari setelah hujan abu tipis, dan kematian berlanjut 7 sampai 10 hari kemudian."},
+    {"id": "U-07", "topic": [ "pakan_air" ], "kw": [ "rumput", "abu", "boleh", "dikasih" ], "text": "Rumput yang terkena abu jangan langsung diberikan. Utamakan pakan kering yang disimpan tertutup dan air bersih."},
+    {"id": "U-08", "topic": [ "pakan_air" ], "kw": [ "stok", "persediaan" ], "text": "Jika abu merusak padang rumput, semua pakan harus dari pakan kering yang diberikan manual. Mendatangkan pakan saat bencana mahal dan sulit, jadi stok pakan kering perlu disiapkan sejak status Waspada."},
+    {"id": "U-09", "topic": [ "evakuasi" ], "kw": [ "pindah", "pindahkan" ], "text": "Jika abu terus beterbangan di padang rumput, pindahkan ternak ke tempat dengan pakan dan air yang baik. Setelah dipindah, ternak masih bisa terdampak. Jika abu menutupi wilayah luas, evakuasi jadi sangat sulit, jadi rencanakan sejak Waspada atau Siaga."},
+    {"id": "U-10", "topic": [ "ternak" ], "kw": [ "anak", "pedet", "cempe", "muda", "rentan" ], "text": "Ternak muda dan ternak yang kurang sehat lebih rentan terhadap abu. Rumput pendek menambah paparan."},
+    {"id": "U-12", "topic": [ "kandang" ], "kw": [ "mesin", "alat", "traktor" ], "text": "Abu bersifat kasar dan bisa merusak mesin pertanian, sehingga perlu perawatan lebih sering."},
+    {"id": "P-01", "topic": [], "kw": [ "tahap" ], "text": "Penanganan ternak dibagi tiga tahap: sebelum bencana (bersiap), saat keadaan darurat, dan sesudah bencana (pemulihan)."},
+    {"id": "P-02", "topic": [ "evakuasi", "pakan_air" ], "kw": [ "persiapan", "siap", "sebelum" ], "text": "Persiapan sebelum bencana: data ternak per nama dan alamat, jalur evakuasi dan lokasi penampungan, gudang pakan, fasilitas air, daftar alat angkut, dan sosialisasi ke peternak."},
+    {"id": "P-03", "topic": [ "evakuasi" ], "kw": [ "jual", "dijual" ], "text": "Saat siaga darurat, jalur evakuasi dan penampungan ditetapkan, pakan dan air disediakan, alat angkut disiapkan, dan ternak dievakuasi. Penjualan ternak difasilitasi pemerintah dengan harga wajar dan harus disetujui peternak."},
+    {"id": "P-04", "topic": [ "evakuasi", "kandang" ], "kw": [ "penampungan", "syarat" ], "text": "Tempat penampungan sementara harus di luar kawasan rawan bencana, aman dari penyakit dan pencurian, punya air bersih dan pakan, memisahkan ternak sehat dari yang sakit, mudah dijangkau kendaraan roda empat, dan tidak jauh dari pemilik."},
+    {"id": "P-05", "topic": [ "kandang" ], "kw": [ "luas", "predator" ], "text": "Kandang yang baik tidak menyakiti atau membuat ternak stres, mudah dibersihkan, cukup luas, dan melindungi dari predator, panas matahari, dan hujan. Ternak dipisah menurut jenis, sifat agresif, dan yang sakit."},
+    {"id": "P-06", "topic": [ "evakuasi" ], "kw": [ "siapa", "posko" ], "text": "Evakuasi dilakukan untuk ternak sehat dan ternak sakit yang masih bisa disembuhkan, diawasi dokter hewan atau orang yang kompeten, lewat jalur yang ditentukan, dan dikoordinasikan dengan Posko PDB."},
+    {"id": "P-07", "topic": [ "evakuasi" ], "kw": [ "kembali", "jemput", "balik", "naik" ], "text": "Banyak peternak kembali ke daerah rawan bencana karena ternaknya belum dievakuasi. Jangan kembali ke zona bahaya. Evakuasi ternak harus menyatu dengan evakuasi warga."},
+    {"id": "P-08", "topic": [ "evakuasi" ], "kw": [ "persiapan", "mandiri" ], "text": "Persiapan evakuasi mandiri: tentukan titik kumpul dan rute, data dan tandai ternak, cek kondisi ternak, siapkan dan bersihkan alat angkut, serta siapkan surat keterangan kepemilikan ternak."},
+    {"id": "P-09", "topic": [ "evakuasi" ], "kw": [ "naikkan", "rampa", "tangga", "bak" ], "text": "Menaikkan ternak: pakai rampa atau tangga setinggi bak kendaraan, naikkan berdasarkan jenis kelamin, umur, dan sifat agresif, lakukan dengan tenang, dan ikat tali leher dengan aman."},
+    {"id": "P-10", "topic": [ "evakuasi" ], "kw": [ "perjalanan", "istirahat" ], "text": "Selama perjalanan: ikuti rambu evakuasi, amati kondisi ternak, dan beri istirahat, pakan, dan air jika perjalanan lama. Ternak sakit atau luka harus segera mendapat pertolongan."},
+    {"id": "P-11", "topic": [ "evakuasi" ], "kw": [ "turunkan", "menurunkan", "sampai" ], "text": "Menurunkan ternak: turunkan secepatnya, singkirkan benda di depan ternak, giring dari satu sisi, jangan kasar, amati tanda pincang dan cedera, lalu bersihkan alat angkut."},
+    {"id": "P-12", "topic": [ "ternak", "evakuasi" ], "kw": [ "kabur", "darurat" ], "text": "Saat evakuasi, siapkan kontak darurat dan kendaraan pengganti. Ternak dengan patah kaki, patah pinggul atau tulang belakang, lumpuh, atau buta diputuskan oleh dokter hewan."},
+    {"id": "P-13", "topic": [ "evakuasi" ], "kw": [ "tanda", "kalung", "cat", "tag", "foto" ], "text": "Pendataan ternak mencatat pemilik dan alamat, jumlah, jenis, jenis kelamin, umur, dan foto. Ternak diberi penanda seperti kalung, cat, atau tag telinga."},
+    {"id": "P-14", "topic": [ "ternak", "pakan_air" ], "kw": [ "sehari", "rutin" ], "text": "Cek ternak minimal dua kali sehari: air minum selalu ada, pakan sesuai, perhatikan perubahan pola makan dan tanda stres panas seperti napas terengah-engah, air liur, lidah menjulur, atau bersuara gaduh."},
+    {"id": "P-15", "topic": [ "ternak" ], "text": "Segera pisahkan ternak yang sakit, tidak mau makan, terlihat melamun, atau kotorannya berair."},
+    {"id": "P-16", "topic": [ "kandang" ], "kw": [ "tandon", "naungan" ], "text": "Cek tandon air, terutama 24 sampai 36 jam pertama, serta kebersihan dan kekuatan kandang dan naungan, supaya ternak terlindung dari panas dan hujan dan tidak kabur."},
+    {"id": "P-17", "topic": [ "ternak" ], "kw": [ "lapor", "petugas" ], "text": "Laporkan ternak yang stres, cedera, luka, sakit, atau mengalami gangguan reproduksi ke petugas. Vitamin, obat cacing, dan kontrol parasit hanya atas saran petugas medis."},
+    {"id": "P-18", "topic": [ "kandang" ], "kw": [ "sanitasi", "cuci" ], "text": "Bersihkan kandang dengan air bersih, semprot desinfektan secara teratur, kapur lantai dan dinding, bersihkan semak dan sampah di luar kandang, dan pakai alat pelindung diri."},
+    {"id": "P-19", "topic": [ "mati_hilang" ], "kw": [ "kubur", "bakar", "bangkai" ], "text": "Ternak mati ditangani di bawah pengawasan petugas peternakan dan kesehatan hewan. Lokasinya ditentukan dinas, petugas memakai alat pelindung diri, dan hasilnya dilaporkan ke Posko PDB."},
+    {"id": "P-21", "topic": [], "kw": [ "pulang", "kembali", "balik", "rumah", "selesai" ], "text": "Ternak dipulangkan setelah kandang, pakan, dan air di lokasi asal dinilai siap, dan kesehatannya diperiksa dulu."},
+    {"id": "P-22", "topic": [], "kw": [ "pemulihan", "setelah", "sesudah", "kerugian" ], "text": "Pemulihan sesudah bencana: beri pakan dan minum sesuai kebutuhan, pengobatan oleh tenaga kesehatan hewan, Puskeswan difungsikan lagi, dan laporan kerugian dibuat."},
+    {"id": "P-23", "topic": [ "mati_hilang" ], "kw": [ "pendataan", "catat", "kerugian" ], "text": "Penilaian cepat mencatat ternak sehat, mati, sakit atau luka, dan hilang, kerusakan sumber air, pakan, dan fasilitas, serta penjualan ternak."},
+    {"id": "P-24", "topic": [], "kw": [ "posko", "relawan", "bantuan", "hubungi" ], "text": "Posko PDB mengendalikan penanganan; Pos Lapangan Penanganan Hewan melaksanakan di lapangan. Relawan dan bantuan melapor ke Posko PDB."},
+    {"id": "R-01", "topic": [], "kw": [ "peliharaan", "kucing", "anjing" ], "text": "Penanganan hewan saat bencana punya tiga tahap: prabencana, darurat bencana, dan pascabencana. Berlaku untuk ternak dan hewan kesayangan."},
+    {"id": "R-02", "topic": [], "kw": [ "peringatan", "status", "pvmbg", "magma" ], "text": "Peringatan dini berasal dari lembaga yang berwenang. Untuk gunung api: PVMBG lewat MAGMA."},
+    {"id": "R-03", "topic": [ "evakuasi" ], "kw": [ "pendataan", "data" ], "text": "Pendataan ternak memuat jumlah ternak dan pemiliknya, lokasi peternakan, dan lokasi layanan kesehatan hewan, lalu dipakai sebagai dasar evakuasi."},
+    {"id": "R-04", "topic": [ "pakan_air" ], "kw": [ "kebutuhan", "persediaan" ], "text": "Persiapan pakan dan air: kenali sumbernya, hitung kebutuhan, dan sediakan tempat simpan pakan dan penampungan air yang mudah dijangkau saat darurat."},
+    {"id": "R-05", "topic": [ "evakuasi" ], "kw": [ "jalur", "pemerintah" ], "text": "Jalur evakuasi ternak dari tempat asal ke tempat penampungan sementara disediakan oleh pemerintah daerah."},
+    {"id": "R-06", "topic": [ "evakuasi" ], "kw": [ "penampungan", "bupati" ], "text": "Evakuasi untuk hewan sehat dan hewan sakit yang masih bisa disembuhkan, ke penampungan yang ditetapkan bupati atau wali kota. Jika penampungan ikut terdampak, hewan dipindah ke penampungan lain."},
+    {"id": "R-07", "topic": [ "mati_hilang" ], "kw": [ "kubur", "bakar" ], "text": "Hewan mati dikubur atau dibakar di bawah pengawasan dokter hewan, oleh petugas atau warga yang memakai alat pelindung diri, lalu dilaporkan ke Posko PDB."},
+    {"id": "R-08", "topic": [ "kandang", "evakuasi" ], "kw": [ "penampungan" ], "text": "Tempat penampungan sementara harus aman, punya air bersih dan pakan, memisahkan hewan sehat dari yang sakit, dan mudah dijangkau relawan dan tenaga kesehatan hewan."},
+    {"id": "R-10", "topic": [], "kw": [ "dinas", "penilaian", "lapor" ], "text": "Penilaian cepat dampak bencana pada ternak dilakukan dinas kabupaten atau kota paling lambat 1x24 jam setelah kejadian."},
+    {"id": "R-11", "topic": [ "evakuasi" ], "kw": [ "jual", "dijual" ], "text": "Pengurangan ternak, misalnya dijual, mempertimbangkan kapasitas penampungan dan harus disetujui pemilik. Pemerintah mendampingi agar harganya wajar."},
+    {"id": "R-12", "topic": [ "ternak" ], "kw": [ "periksa", "pemeriksaan" ], "text": "Pemeriksaan dan layanan kesehatan hewan dilakukan petugas dinas di bawah penyeliaan dokter hewan."},
+    {"id": "R-13", "topic": [ "pakan_air" ], "text": "Pakan dan air diberikan sesuai kebutuhan, mudah dijangkau hewan, dan tidak boleh mengandung bahan berbahaya. Air bersih dipakai untuk minum dan kebersihan."},
+    {"id": "R-14", "topic": [ "mati_hilang" ], "kw": [ "pendataan", "catat", "bantuan", "ganti" ], "text": "Pendataan dampak mencatat hewan mati, hilang, hidup, dijual, dan sakit atau cedera, serta kerusakan kandang, sumber air, gudang pakan, dan lahan hijauan."},
+    {"id": "R-15", "topic": [], "kw": [ "pulang", "bantuan", "restocking", "sesudah", "setelah" ], "text": "Sesudah bencana: kajian kebutuhan, bantuan ternak, dan pengembalian ternak setelah kandang dan fasilitas di lokasi dinilai layak."},
+    {"id": "R-16", "topic": [], "kw": [ "posko", "komando", "relawan" ], "text": "Posko PDB mengendalikan seluruh penanganan; Pos Lapangan Penanganan Hewan melaksanakan di lapangan. Bantuan dan relawan dikoordinasikan Posko PDB."}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "success": true,
+  "data": {
+    "id": "SMR:GLD1:CCTV:0",
+    "volcano_code": "SMR",
+    "volcano_name": "Semeru",
+    "station": "GLD1",
+    "sensor": "CCTV",
+    "hit": 1387,
+    "captured_at": "2026-12-12T05:46:23Z",
+    "urls": [
+      "https://vsi.esdm.go.id/outpost-hub/visual-images/render/2026-12-12_12-46-23_525.jpg"
+    ]
+  }
+}

@@ -1,0 +1,649 @@
+{
+  "data": [
+    {
+      "gunung_api": {
+        "code": "MER",
+        "nama": "Merapi",
+        "deskripsi": "Terletak di Kab/Kota Boyolali, Daerah Istimewa Yogyakarta dan Jawa Tengah dengan posisi geografis di Latitude -7.542°LU, Longitude 110.442°BT dan memiliki ketinggian 2968.0 mdpl",
+        "status": 3,
+        "koordinat": {
+          "latitude": -7.542,
+          "longitude": 110.442
+        },
+        "elevation": 2968
+      },
+      "laporan_terakhir": {
+        "noticenumber": "202612111200",
+        "tanggal": "2026-12-11",
+        "dibuat_oleh": "Suraji#Suraji",
+        "visual": {
+          "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah nihil. ",
+          "lainnya": "Teramati 3 kali guguran lava ke arah Barat Daya ( Hulu Kali Sat/Putih ) dengan jarak luncur maksimum 1.700 meter .",
+          "foto": "https://magma.vsi.esdm.go.id/img/ga/MER/MER202612111200.png"
+        },
+        "klimatologi": {
+          "deskripsi": "Cuaca mendung, angin lemah ke arah barat. Suhu udara sekitar 20.3-23.7&deg;C. Kelembaban 92.31-97.2%. "
+        },
+        "gempa": {
+          "deskripsi": [
+            "18 kali gempa Guguran dengan amplitudo 2.0-28.0 mm dan lama gempa 55.5-192.43 detik. ",
+            "2 kali gempa Hembusan dengan amplitudo 18.0-28.0 mm dan lama gempa 59.44-70.13 detik. ",
+            "11 kali gempa Hybrid/Fase Banyak dengan amplitudo 2.0-13.0 mm, S-P 0.3-0.5 detik dan lama gempa 10.25-50.14 detik. "
+          ],
+          "grafik": ""
+        },
+        "rekomendasi": "1. Potensi bahaya saat ini berupa guguran lava dan awanpanas pada sektor selatan-barat daya meliputi Sungai Boyong sejauh maksimal 5 km, Sungai Bedog, Krasak, Bebeng sejauh maksimal 7 km. Pada sektor tenggara meliputi Sungai Woro sejauh maksimal 3 km dan Sungai Gendol 5 km. Sedangkan lontaran material vulkanik bila terjadi letusan eksplosif dapat menjangkau radius 3 km dari puncak.\n2. Data pemantauan menunjukkan suplai magma masih berlangsung yang dapat memicu terjadinya awanpanas guguran di dalam daerah potensi bahaya.\n3. Masyarakat agar tidak melakukan kegiatan apapun di daerah potensi bahaya.\n4. Masyarakat agar mewaspadai bahaya lahar dan awanpanas guguran [ APG ] terutama saat terjadi hujan di seputar Gunung Merapi.\n5. Masyarakat agar mengantisipasi gangguan akibat abu vulkanik dari erupsi Gunung Merapi.\n6. Jika terjadi perubahan aktivitas yang signifikan, maka tingkat aktivitas Gunung Merapi akan segera ditinjau kembali."
+      },
+      "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/MER/MER/202612111200",
+      "share": {
+        "url": "https://magma.esdm.go.id/volcano/activity-report/a16623d4-177a-4550-92c1-b2c658f91006/detail",
+        "description": "Laporan 6 Jam Aktivitas Gunung Api Merapi. Tanggal 2026-12-11 pukul 12:00-18:00 WIB. https://magma.esdm.go.id/volcano/activity-report/a16623d4-177a-4550-92c1-b2c658f91006/detail",
+        "photo": "https://magma.vsi.esdm.go.id/img/ga/MER/MER202612111200.png"
+      }
+    },
+    {
+      "gunung_api": {
+        "code": "MER",
+        "nama": "Merapi",
+        "deskripsi": "Terletak di Kab/Kota Boyolali, Daerah Istimewa Yogyakarta dan Jawa Tengah dengan posisi geografis di Latitude -7.542°LU, Longitude 110.442°BT dan memiliki ketinggian 2968.0 mdpl",
+        "status": 3,
+        "koordinat": {
+          "latitude": -7.542,
+          "longitude": 110.442
+        },
+        "elevation": 2968
+      },
+      "laporan_terakhir": {
+        "noticenumber": "202612110600",
+        "tanggal": "2026-12-11",
+        "dibuat_oleh": "Yulianto#Ngadiyo",
+        "visual": {
+          "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Teramati asap kawah utama berwarna putih dengan intensitas sedang tinggi sekitar 400 meter dari puncak. ",
+          "lainnya": "Teramati 1 kali awan panas guguran ke arah (Kali Sat/Putih) dengan jarak luncur maksimum 1.500 meter.\nTeramati 1 kali guguran lava ke arah (Kali Krasak) dengan jarak luncur maksimum 1.800  meter. ",
+          "foto": "https://magma.vsi.esdm.go.id/img/ga/MER/MER202612110600.png"
+        },
+        "klimatologi": {
+          "deskripsi": "Cuaca berawan hingga mendung, angin tenang ke arah barat. Suhu udara sekitar 21.7-27.0&deg;C. Kelembaban 90.6-96.0%. "
+        },
+        "gempa": {
+          "deskripsi": [
+            "1 kali gempa Low Frequency dengan amplitudo 2.0 mm dan lama gempa 14.51 detik. ",
+            "1 kali gempa Awan Panas Guguran dengan amplitudo 27.0 mm dan lama gempa 119.9 detik. ",
+            "3 kali gempa Hembusan dengan amplitudo 24.0-41.0 mm dan lama gempa 41.96-66.43 detik. ",
+            "2 kali gempa Vulkanik Dangkal dengan amplitudo 3.0-12.0 mm dan lama gempa 12.8-17.52 detik. ",
+            "8 kali gempa Hybrid/Fase Banyak dengan amplitudo 2.0-14.0 mm, S-P 0.2-0.5 detik dan lama gempa 20.58-43.15 detik. ",
+            "17 kali gempa Guguran dengan amplitudo 2.0-47.0 mm dan lama gempa 63.6-202.16 detik. "
+          ],
+          "grafik": ""
+        },
+        "rekomendasi": "1. Potensi bahaya saat ini berupa guguran lava dan awanpanas pada sektor selatan-barat daya meliputi Sungai Boyong sejauh maksimal 5 km, Sungai Bedog, Krasak, Bebeng sejauh maksimal 7 km. Pada sektor tenggara meliputi Sungai Woro sejauh maksimal 3 km dan Sungai Gendol 5 km. Sedangkan lontaran material vulkanik bila terjadi letusan eksplosif dapat menjangkau radius 3 km dari puncak.\n2. Data pemantauan menunjukkan suplai magma masih berlangsung yang dapat memicu terjadinya awanpanas guguran di dalam daerah potensi bahaya.\n3. Masyarakat agar tidak melakukan kegiatan apapun di daerah potensi bahaya.\n4. Masyarakat agar mewaspadai bahaya lahar dan awanpanas guguran [ APG ] terutama saat terjadi hujan di seputar Gunung Merapi.\n5. Masyarakat agar mengantisipasi gangguan akibat abu vulkanik dari erupsi Gunung Merapi.\n6. Jika terjadi perubahan aktivitas yang signifikan, maka tingkat aktivitas Gunung Merapi akan segera ditinjau kembali."
+      },
+      "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/MER/MER/202612110600",
+      "share": {
+        "url": "https://magma.esdm.go.id/volcano/activity-report/7afa56d1-a006-438e-8c4f-825c1f77215c/detail",
+        "description": "Laporan 6 Jam Aktivitas Gunung Api Merapi. Tanggal 2026-12-11 pukul 06:00-12:00 WIB. https://magma.esdm.go.id/volcano/activity-report/7afa56d1-a006-438e-8c4f-825c1f77215c/detail",
+        "photo": "https://magma.vsi.esdm.go.id/img/ga/MER/MER202612110600.png"
+      }
+    },
+    {
+      "gunung_api": {
+        "code": "MER",
+        "nama": "Merapi",
+        "deskripsi": "Terletak di Kab/Kota Boyolali, Daerah Istimewa Yogyakarta dan Jawa Tengah dengan posisi geografis di Latitude -7.542°LU, Longitude 110.442°BT dan memiliki ketinggian 2968.0 mdpl",
+        "status": 3,
+        "koordinat": {
+          "latitude": -7.542,
+          "longitude": 110.442
+        },
+        "elevation": 2968
+      },
+      "laporan_terakhir": {
+        "noticenumber": "202612110000",
+        "tanggal": "2026-12-11",
+        "dibuat_oleh": "Yulianto#Alzwar Nurmanaji, A.Md",
+        "visual": {
+          "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Teramati asap kawah utama berwarna putih dengan intensitas sedang tinggi sekitar 500 meter dari puncak. ",
+          "lainnya": "Teramati 8 kali guguran lava ke arah Barat Daya (Kali Sat/Putih dan Kali Boyong) jarak luncur maksimum 1700 meter.",
+          "foto": "https://magma.vsi.esdm.go.id/img/ga/MER/MER202612110000.png"
+        },
+        "klimatologi": {
+          "deskripsi": "Cuaca berawan, angin tenang ke arah barat. Suhu udara sekitar 18.3-21.0&deg;C. Kelembaban 95.0-95.9%. "
+        },
+        "gempa": {
+          "deskripsi": [
+            "8 kali gempa Hybrid/Fase Banyak dengan amplitudo 2.0-24.0 mm, S-P tidak teramati dan lama gempa 24.17-57.81 detik. ",
+            "3 kali gempa Vulkanik Dangkal dengan amplitudo 3.0-4.0 mm dan lama gempa 13.39-18.7 detik. ",
+            "2 kali gempa Hembusan dengan amplitudo 24.0-38.0 mm dan lama gempa 38.2-49.95 detik. ",
+            "1 kali gempa Tektonik Jauh dengan amplitudo 2.0 mm, S-P tidak teramati dan lama gempa 28.8 detik. ",
+            "18 kali gempa Guguran dengan amplitudo 2.0-10.0 mm dan lama gempa 11.93-193.85 detik. "
+          ],
+          "grafik": ""
+        },
+        "rekomendasi": "1. Potensi bahaya saat ini berupa guguran lava dan awanpanas pada sektor selatan-barat daya meliputi Sungai Boyong sejauh maksimal 5 km, Sungai Bedog, Krasak, Bebeng sejauh maksimal 7 km. Pada sektor tenggara meliputi Sungai Woro sejauh maksimal 3 km dan Sungai Gendol 5 km. Sedangkan lontaran material vulkanik bila terjadi letusan eksplosif dapat menjangkau radius 3 km dari puncak.\n2. Data pemantauan menunjukkan suplai magma masih berlangsung yang dapat memicu terjadinya awanpanas guguran di dalam daerah potensi bahaya.\n3. Masyarakat agar tidak melakukan kegiatan apapun di daerah potensi bahaya.\n4. Masyarakat agar mewaspadai bahaya lahar dan awanpanas guguran [ APG ] terutama saat terjadi hujan di seputar Gunung Merapi.\n5. Masyarakat agar mengantisipasi gangguan akibat abu vulkanik dari erupsi Gunung Merapi.\n6. Jika terjadi perubahan aktivitas yang signifikan, maka tingkat aktivitas Gunung Merapi akan segera ditinjau kembali."
+      },
+      "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/MER/MER/202612110000",
+      "share": {
+        "url": "https://magma.esdm.go.id/volcano/activity-report/fa0c981b-bb64-47cc-b3bf-39444f444845/detail",
+        "description": "Laporan 6 Jam Aktivitas Gunung Api Merapi. Tanggal 2026-12-11 pukul 00:00-06:00 WIB. https://magma.esdm.go.id/volcano/activity-report/fa0c981b-bb64-47cc-b3bf-39444f444845/detail",
+        "photo": "https://magma.vsi.esdm.go.id/img/ga/MER/MER202612110000.png"
+      }
+    },
+    {
+      "gunung_api": {
+        "code": "MER",
+        "nama": "Merapi",
+        "deskripsi": "Terletak di Kab/Kota Boyolali, Daerah Istimewa Yogyakarta dan Jawa Tengah dengan posisi geografis di Latitude -7.542°LU, Longitude 110.442°BT dan memiliki ketinggian 2968.0 mdpl",
+        "status": 3,
+        "koordinat": {
+          "latitude": -7.542,
+          "longitude": 110.442
+        },
+        "elevation": 2968
+      },
+      "laporan_terakhir": {
+        "noticenumber": "202612101800",
+        "tanggal": "2026-12-10",
+        "dibuat_oleh": "Yulianto#Ngadiyo",
+        "visual": {
+          "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah nihil. ",
+          "lainnya": "Teramati 2 kali guguran lava ke arah (Kali Sat/Putih dan Kali Krasak) dengan jarak luncur maksimum 1.900 meter.",
+          "foto": "https://magma.vsi.esdm.go.id/img/ga/MER/MER202612101800.png"
+        },
+        "klimatologi": {
+          "deskripsi": "Cuaca mendung hingga hujan, angin lemah ke arah barat. Suhu udara sekitar 18.8-22.0&deg;C. Kelembaban 98.0-100.0%. "
+        },
+        "gempa": {
+          "deskripsi": [
+            "14 kali gempa Hybrid/Fase Banyak dengan amplitudo 2.0-13.0 mm, S-P tidak teramati dan lama gempa 16.44-53.46 detik. ",
+            "5 kali gempa Vulkanik Dangkal dengan amplitudo 2.0-8.0 mm dan lama gempa 9.51-28.36 detik. ",
+            "13 kali gempa Guguran dengan amplitudo 2.0-14.0 mm dan lama gempa 65.03-220.17 detik. ",
+            "3 kali gempa Hembusan dengan amplitudo 15.0-37.0 mm dan lama gempa 31.38-60.02 detik. "
+          ],
+          "grafik": ""
+        },
+        "rekomendasi": "1. Potensi bahaya saat ini berupa guguran lava dan awanpanas pada sektor selatan-barat daya meliputi Sungai Boyong sejauh maksimal 5 km, Sungai Bedog, Krasak, Bebeng sejauh maksimal 7 km. Pada sektor tenggara meliputi Sungai Woro sejauh maksimal 3 km dan Sungai Gendol 5 km. Sedangkan lontaran material vulkanik bila terjadi letusan eksplosif dapat menjangkau radius 3 km dari puncak.\n2. Data pemantauan menunjukkan suplai magma masih berlangsung yang dapat memicu terjadinya awanpanas guguran di dalam daerah potensi bahaya.\n3. Masyarakat agar tidak melakukan kegiatan apapun di daerah potensi bahaya.\n4. Masyarakat agar mewaspadai bahaya lahar dan awanpanas guguran [ APG ] terutama saat terjadi hujan di seputar Gunung Merapi.\n5. Masyarakat agar mengantisipasi gangguan akibat abu vulkanik dari erupsi Gunung Merapi.\n6. Jika terjadi perubahan aktivitas yang signifikan, maka tingkat aktivitas Gunung Merapi akan segera ditinjau kembali."
+      },
+      "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/MER/MER/202612101800",
+      "share": {
+        "url": "https://magma.esdm.go.id/volcano/activity-report/fbbc9c3f-ef24-49a4-9d9e-03287008d26a/detail",
+        "description": "Laporan 6 Jam Aktivitas Gunung Api Merapi. Tanggal 2026-12-10 pukul 18:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/fbbc9c3f-ef24-49a4-9d9e-03287008d26a/detail",
+        "photo": "https://magma.vsi.esdm.go.id/img/ga/MER/MER202612101800.png"
+      }
+    },
+    {
+      "gunung_api": {
+        "code": "MER",
+        "nama": "Merapi",
+        "deskripsi": "Terletak di Kab/Kota Boyolali, Daerah Istimewa Yogyakarta dan Jawa Tengah dengan posisi geografis di Latitude -7.542°LU, Longitude 110.442°BT dan memiliki ketinggian 2968.0 mdpl",
+        "status": 3,
+        "koordinat": {
+          "latitude": -7.542,
+          "longitude": 110.442
+        },
+        "elevation": 2968
+      },
+      "laporan_terakhir": {
+        "noticenumber": "202612101200",
+        "tanggal": "2026-12-10",
+        "dibuat_oleh": "Yulianto#Alzwar Nurmanaji, A.Md",
+        "visual": {
+          "deskripsi": "Gunung api tertutup Kabut 0-II hingga tertutup Kabut 0-III.  Asap kawah nihil. ",
+          "lainnya": "Nihil",
+          "foto": "https://magma.vsi.esdm.go.id/img/ga/MER/MER202612101200.png"
+        },
+        "klimatologi": {
+          "deskripsi": "Cuaca mendung hingga hujan, angin tenang ke arah barat. Suhu udara sekitar 19.9-23.0&deg;C. Kelembaban 93.0-98.1%. "
+        },
+        "gempa": {
+          "deskripsi": [
+            "8 kali gempa Hybrid/Fase Banyak dengan amplitudo 2.0-16.0 mm, S-P tidak teramati dan lama gempa 14.39-43.57 detik. ",
+            "2 kali gempa Vulkanik Dangkal dengan amplitudo 2.0-5.0 mm dan lama gempa 13.1-21.59 detik. ",
+            "14 kali gempa Guguran dengan amplitudo 2.0-38.0 mm dan lama gempa 34.51-283.96 detik. ",
+            "3 kali gempa Hembusan dengan amplitudo 19.0-29.0 mm dan lama gempa 49.42-62.23 detik. "
+          ],
+          "grafik": ""
+        },
+        "rekomendasi": "1. Potensi bahaya saat ini berupa guguran lava dan awanpanas pada sektor selatan-barat daya meliputi Sungai Boyong sejauh maksimal 5 km, Sungai Bedog, Krasak, Bebeng sejauh maksimal 7 km. Pada sektor tenggara meliputi Sungai Woro sejauh maksimal 3 km dan Sungai Gendol 5 km. Sedangkan lontaran material vulkanik bila terjadi letusan eksplosif dapat menjangkau radius 3 km dari puncak.\n2. Data pemantauan menunjukkan suplai magma masih berlangsung yang dapat memicu terjadinya awanpanas guguran di dalam daerah potensi bahaya.\n3. Masyarakat agar tidak melakukan kegiatan apapun di daerah potensi bahaya.\n4. Masyarakat agar mewaspadai bahaya lahar dan awanpanas guguran [ APG ] terutama saat terjadi hujan di seputar Gunung Merapi.\n5. Masyarakat agar mengantisipasi gangguan akibat abu vulkanik dari erupsi Gunung Merapi.\n6. Jika terjadi perubahan aktivitas yang signifikan, maka tingkat aktivitas Gunung Merapi akan segera ditinjau kembali."
+      },
+      "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/MER/MER/202612101200",
+      "share": {
+        "url": "https://magma.esdm.go.id/volcano/activity-report/206d11f9-b71a-42b1-b1e7-e3d14a561117/detail",
+        "description": "Laporan 6 Jam Aktivitas Gunung Api Merapi. Tanggal 2026-12-10 pukul 12:00-18:00 WIB. https://magma.esdm.go.id/volcano/activity-report/206d11f9-b71a-42b1-b1e7-e3d14a561117/detail",
+        "photo": "https://magma.vsi.esdm.go.id/img/ga/MER/MER202612101200.png"
+      }
+    },
+    {
+      "gunung_api": {
+        "code": "MER",
+        "nama": "Merapi",
+        "deskripsi": "Terletak di Kab/Kota Boyolali, Daerah Istimewa Yogyakarta dan Jawa Tengah dengan posisi geografis di Latitude -7.542°LU, Longitude 110.442°BT dan memiliki ketinggian 2968.0 mdpl",
+        "status": 3,
+        "koordinat": {
+          "latitude": -7.542,
+          "longitude": 110.442
+        },
+        "elevation": 2968
+      },
+      "laporan_terakhir": {
+        "noticenumber": "202612100600",
+        "tanggal": "2026-12-10",
+        "dibuat_oleh": "Yulianto#Yulianto",
+        "visual": {
+          "deskripsi": "Gunung api tertutup Kabut 0-II hingga tertutup Kabut 0-III.  Asap kawah nihil. ",
+          "lainnya": "Nihil",
+          "foto": "https://magma.vsi.esdm.go.id/img/ga/MER/MER202612100600.png"
+        },
+        "klimatologi": {
+          "deskripsi": "Cuaca berawan hingga mendung, angin tenang ke arah timur. Suhu udara sekitar 22.9-27.0&deg;C. Kelembaban 76.0-93.2%. "
+        },
+        "gempa": {
+          "deskripsi": [
+            "16 kali gempa Guguran dengan amplitudo 2.0-17.0 mm dan lama gempa 38.3-194.49 detik. ",
+            "3 kali gempa Hembusan dengan amplitudo 19.0-30.0 mm dan lama gempa 31.24-54.33 detik. ",
+            "16 kali gempa Hybrid/Fase Banyak dengan amplitudo 2.0-16.0 mm, S-P 0.3-0.5 detik dan lama gempa 11.23-32.95 detik. ",
+            "1 kali gempa Vulkanik Dangkal dengan amplitudo 9.0 mm dan lama gempa 12.56 detik. "
+          ],
+          "grafik": ""
+        },
+        "rekomendasi": "1. Potensi bahaya saat ini berupa guguran lava dan awanpanas pada sektor selatan-barat daya meliputi Sungai Boyong sejauh maksimal 5 km, Sungai Bedog, Krasak, Bebeng sejauh maksimal 7 km. Pada sektor tenggara meliputi Sungai Woro sejauh maksimal 3 km dan Sungai Gendol 5 km. Sedangkan lontaran material vulkanik bila terjadi letusan eksplosif dapat menjangkau radius 3 km dari puncak.\n2. Data pemantauan menunjukkan suplai magma masih berlangsung yang dapat memicu terjadinya awanpanas guguran di dalam daerah potensi bahaya.\n3. Masyarakat agar tidak melakukan kegiatan apapun di daerah potensi bahaya.\n4. Masyarakat agar mewaspadai bahaya lahar dan awanpanas guguran [ APG ] terutama saat terjadi hujan di seputar Gunung Merapi.\n5. Masyarakat agar mengantisipasi gangguan akibat abu vulkanik dari erupsi Gunung Merapi.\n6. Jika terjadi perubahan aktivitas yang signifikan, maka tingkat aktivitas Gunung Merapi akan segera ditinjau kembali."
+      },
+      "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/MER/MER/202612100600",
+      "share": {
+        "url": "https://magma.esdm.go.id/volcano/activity-report/3238e4b2-2b0e-4fcc-a5af-c02852bf7799/detail",
+        "description": "Laporan 6 Jam Aktivitas Gunung Api Merapi. Tanggal 2026-12-10 pukul 06:00-12:00 WIB. https://magma.esdm.go.id/volcano/activity-report/3238e4b2-2b0e-4fcc-a5af-c02852bf7799/detail",
+        "photo": "https://magma.vsi.esdm.go.id/img/ga/MER/MER202612100600.png"
+      }
+    },
+    {
+      "gunung_api": {
+        "code": "MER",
+        "nama": "Merapi",
+        "deskripsi": "Terletak di Kab/Kota Boyolali, Daerah Istimewa Yogyakarta dan Jawa Tengah dengan posisi geografis di Latitude -7.542°LU, Longitude 110.442°BT dan memiliki ketinggian 2968.0 mdpl",
+        "status": 3,
+        "koordinat": {
+          "latitude": -7.542,
+          "longitude": 110.442
+        },
+        "elevation": 2968
+      },
+      "laporan_terakhir": {
+        "noticenumber": "202612102400",
+        "tanggal": "2026-12-10",
+        "dibuat_oleh": "Ngadiyo",
+        "visual": {
+          "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Teramati asap kawah utama berwarna putih dengan intensitas tebal tinggi sekitar 100 meter dari puncak. ",
+          "lainnya": "Teramati 5 kali guguran lava ke arah barat daya (Kali Sat/Putih dan Kali Krasak) dengan jarak luncur maksimum 2.000 meter. ",
+          "foto": "https://magma.vsi.esdm.go.id/img/ga/MER/MER202612102400.png"
+        },
+        "klimatologi": {
+          "deskripsi": "Cuaca berawan hingga hujan, angin lemah ke arah timur dan barat. Suhu udara sekitar 18.8-27.0&deg;C. Kelembaban 76.0-100.0%. "
+        },
+        "gempa": {
+          "deskripsi": [
+            "1 kali gempa Tektonik Jauh dengan amplitudo 301.0 mm, S-P tidak teramati dan lama gempa 112.32 detik. ",
+            "8 kali gempa Vulkanik Dangkal dengan amplitudo 2.0-9.0 mm dan lama gempa 9.51-28.36 detik. ",
+            "9 kali gempa Hembusan dengan amplitudo 15.0-37.0 mm dan lama gempa 31.24-62.23 detik. ",
+            "56 kali gempa Hybrid/Fase Banyak dengan amplitudo 2.0-32.0 mm, S-P 0.3-0.5 detik dan lama gempa 9.68-53.46 detik. ",
+            "59 kali gempa Guguran dengan amplitudo 2.0-38.0 mm dan lama gempa 34.51-283.96 detik. "
+          ],
+          "grafik": ""
+        },
+        "rekomendasi": "1. Potensi bahaya saat ini berupa guguran lava dan awanpanas pada sektor selatan-barat daya meliputi Sungai Boyong sejauh maksimal 5 km, Sungai Bedog, Krasak, Bebeng sejauh maksimal 7 km. Pada sektor tenggara meliputi Sungai Woro sejauh maksimal 3 km dan Sungai Gendol 5 km. Sedangkan lontaran material vulkanik bila terjadi letusan eksplosif dapat menjangkau radius 3 km dari puncak.\n2. Data pemantauan menunjukkan suplai magma masih berlangsung yang dapat memicu terjadinya awanpanas guguran di dalam daerah potensi bahaya.\n3. Masyarakat agar tidak melakukan kegiatan apapun di daerah potensi bahaya.\n4. Masyarakat agar mewaspadai bahaya lahar dan awanpanas guguran [ APG ] terutama saat terjadi hujan di seputar Gunung Merapi.\n5. Masyarakat agar mengantisipasi gangguan akibat abu vulkanik dari erupsi Gunung Merapi.\n6. Jika terjadi perubahan aktivitas yang signifikan, maka tingkat aktivitas Gunung Merapi akan segera ditinjau kembali."
+      },
+      "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/MER/MER/202612102400",
+      "share": {
+        "url": "https://magma.esdm.go.id/volcano/activity-report/d79ed901-4481-487a-96cf-aabce9d1ac61/detail",
+        "description": "Laporan 24 Jam Aktivitas Gunung Api Merapi. Tanggal 2026-12-10 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/d79ed901-4481-487a-96cf-aabce9d1ac61/detail",
+        "photo": "https://magma.vsi.esdm.go.id/img/ga/MER/MER202612102400.png"
+      }
+    },
+    {
+      "gunung_api": {
+        "code": "MER",
+        "nama": "Merapi",
+        "deskripsi": "Terletak di Kab/Kota Boyolali, Daerah Istimewa Yogyakarta dan Jawa Tengah dengan posisi geografis di Latitude -7.542°LU, Longitude 110.442°BT dan memiliki ketinggian 2968.0 mdpl",
+        "status": 3,
+        "koordinat": {
+          "latitude": -7.542,
+          "longitude": 110.442
+        },
+        "elevation": 2968
+      },
+      "laporan_terakhir": {
+        "noticenumber": "202612091800",
+        "tanggal": "2026-12-09",
+        "dibuat_oleh": "Yulianto#Yulianto",
+        "visual": {
+          "deskripsi": "Gunung api tertutup Kabut 0-III.  Asap kawah nihil. ",
+          "lainnya": "Nihil",
+          "foto": "https://magma.vsi.esdm.go.id/img/ga/MER/MER202612091800.png"
+        },
+        "klimatologi": {
+          "deskripsi": "Cuaca mendung, angin tenang ke arah timur. Suhu udara sekitar 19.3&deg;C. Kelembaban 100.0%. "
+        },
+        "gempa": {
+          "deskripsi": [
+            "1 kali gempa Hembusan dengan amplitudo 17.0 mm dan lama gempa 39.8 detik. ",
+            "14 kali gempa Guguran dengan amplitudo 2.0-36.0 mm dan lama gempa 47.95-215.26 detik. ",
+            "14 kali gempa Hybrid/Fase Banyak dengan amplitudo 2.0-16.0 mm, S-P 0.3-0.5 detik dan lama gempa 12.53-35.92 detik. "
+          ],
+          "grafik": ""
+        },
+        "rekomendasi": "1. Potensi bahaya saat ini berupa guguran lava dan awanpanas pada sektor selatan-barat daya meliputi Sungai Boyong sejauh maksimal 5 km, Sungai Bedog, Krasak, Bebeng sejauh maksimal 7 km. Pada sektor tenggara meliputi Sungai Woro sejauh maksimal 3 km dan Sungai Gendol 5 km. Sedangkan lontaran material vulkanik bila terjadi letusan eksplosif dapat menjangkau radius 3 km dari puncak.\n2. Data pemantauan menunjukkan suplai magma masih berlangsung yang dapat memicu terjadinya awanpanas guguran di dalam daerah potensi bahaya.\n3. Masyarakat agar tidak melakukan kegiatan apapun di daerah potensi bahaya.\n4. Masyarakat agar mewaspadai bahaya lahar dan awanpanas guguran [ APG ] terutama saat terjadi hujan di seputar Gunung Merapi.\n5. Masyarakat agar mengantisipasi gangguan akibat abu vulkanik dari erupsi Gunung Merapi.\n6. Jika terjadi perubahan aktivitas yang signifikan, maka tingkat aktivitas Gunung Merapi akan segera ditinjau kembali."
+      },
+      "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/MER/MER/202612091800",
+      "share": {
+        "url": "https://magma.esdm.go.id/volcano/activity-report/a3708548-6c8a-43e6-8a11-001787e6a22c/detail",
+        "description": "Laporan 6 Jam Aktivitas Gunung Api Merapi. Tanggal 2026-12-09 pukul 18:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/a3708548-6c8a-43e6-8a11-001787e6a22c/detail",
+        "photo": "https://magma.vsi.esdm.go.id/img/ga/MER/MER202612091800.png"
+      }
+    },
+    {
+      "gunung_api": {
+        "code": "MER",
+        "nama": "Merapi",
+        "deskripsi": "Terletak di Kab/Kota Boyolali, Daerah Istimewa Yogyakarta dan Jawa Tengah dengan posisi geografis di Latitude -7.542°LU, Longitude 110.442°BT dan memiliki ketinggian 2968.0 mdpl",
+        "status": 3,
+        "koordinat": {
+          "latitude": -7.542,
+          "longitude": 110.442
+        },
+        "elevation": 2968
+      },
+      "laporan_terakhir": {
+        "noticenumber": "202612090600",
+        "tanggal": "2026-12-09",
+        "dibuat_oleh": "Yulianto#Suratno",
+        "visual": {
+          "deskripsi": "Gunung api tertutup Kabut 0-III.  Asap kawah nihil. ",
+          "lainnya": "Teramati 1 kali guguran lava ke arah Barat Daya ( Kali Sat/Putih) dengan jarak luncur maksimum 2.000 meter.",
+          "foto": "https://magma.vsi.esdm.go.id/img/ga/MER/MER202612090600.png"
+        },
+        "klimatologi": {
+          "deskripsi": "Cuaca mendung, angin tenang ke arah timur. Suhu udara sekitar 22.9&deg;C. Kelembaban 90.8%. "
+        },
+        "gempa": {
+          "deskripsi": [
+            "5 kali gempa Hybrid/Fase Banyak dengan amplitudo 2.0-15.0 mm, S-P 0.2-0.7 detik dan lama gempa 7.11-14.57 detik. ",
+            "6 kali gempa Hembusan dengan amplitudo 8.0-24.0 mm dan lama gempa 47.06-67.76 detik. ",
+            "14 kali gempa Guguran dengan amplitudo 2.0-24.0 mm dan lama gempa 41.33-116.21 detik. ",
+            "6 kali gempa Vulkanik Dangkal dengan amplitudo 2.0-40.0 mm dan lama gempa 6.71-19.86 detik. "
+          ],
+          "grafik": ""
+        },
+        "rekomendasi": "1. Potensi bahaya saat ini berupa guguran lava dan awanpanas pada sektor selatan-barat daya meliputi Sungai Boyong sejauh maksimal 5 km, Sungai Bedog, Krasak, Bebeng sejauh maksimal 7 km. Pada sektor tenggara meliputi Sungai Woro sejauh maksimal 3 km dan Sungai Gendol 5 km. Sedangkan lontaran material vulkanik bila terjadi letusan eksplosif dapat menjangkau radius 3 km dari puncak.\n2. Data pemantauan menunjukkan suplai magma masih berlangsung yang dapat memicu terjadinya awanpanas guguran di dalam daerah potensi bahaya.\n3. Masyarakat agar tidak melakukan kegiatan apapun di daerah potensi bahaya.\n4. Masyarakat agar mewaspadai bahaya lahar dan awanpanas guguran [ APG ] terutama saat terjadi hujan di seputar Gunung Merapi.\n5. Masyarakat agar mengantisipasi gangguan akibat abu vulkanik dari erupsi Gunung Merapi.\n6. Jika terjadi perubahan aktivitas yang signifikan, maka tingkat aktivitas Gunung Merapi akan segera ditinjau kembali."
+      },
+      "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/MER/MER/202612090600",
+      "share": {
+        "url": "https://magma.esdm.go.id/volcano/activity-report/a1bd4021-7f6f-4433-9af1-f64598b011a5/detail",
+        "description": "Laporan 6 Jam Aktivitas Gunung Api Merapi. Tanggal 2026-12-09 pukul 06:00-12:00 WIB. https://magma.esdm.go.id/volcano/activity-report/a1bd4021-7f6f-4433-9af1-f64598b011a5/detail",
+        "photo": "https://magma.vsi.esdm.go.id/img/ga/MER/MER202612090600.png"
+      }
+    },
+    {
+      "gunung_api": {
+        "code": "MER",
+        "nama": "Merapi",
+        "deskripsi": "Terletak di Kab/Kota Boyolali, Daerah Istimewa Yogyakarta dan Jawa Tengah dengan posisi geografis di Latitude -7.542°LU, Longitude 110.442°BT dan memiliki ketinggian 2968.0 mdpl",
+        "status": 3,
+        "koordinat": {
+          "latitude": -7.542,
+          "longitude": 110.442
+        },
+        "elevation": 2968
+      },
+      "laporan_terakhir": {
+        "noticenumber": "202612092400",
+        "tanggal": "2026-12-09",
+        "dibuat_oleh": "Yulianto",
+        "visual": {
+          "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Teramati asap kawah utama berwarna putih dengan intensitas sedang tinggi sekitar 50 meter dari puncak. ",
+          "lainnya": "Teramati 6 kali guguran lava ke arah Kali Sat/Putih,Kali Krasak dengan jarak luncur maksimum 2.000 meter ",
+          "foto": "https://magma.vsi.esdm.go.id/img/ga/MER/MER202612092400.png"
+        },
+        "klimatologi": {
+          "deskripsi": "Cuaca cerah hingga mendung, angin lemah hingga sedang ke arah utara, timur dan barat. Suhu udara sekitar 18.7-22.0&deg;C. Kelembaban 85.0-100.0%. "
+        },
+        "gempa": {
+          "deskripsi": [
+            "7 kali gempa Vulkanik Dangkal dengan amplitudo 2.0-40.0 mm dan lama gempa 6.71-20.48 detik. ",
+            "59 kali gempa Guguran dengan amplitudo 2.0-36.0 mm dan lama gempa 41.33-232.41 detik. ",
+            "56 kali gempa Hybrid/Fase Banyak dengan amplitudo 2.0-38.0 mm, S-P 0.2-0.6 detik dan lama gempa 7.11-59.18 detik. ",
+            "11 kali gempa Hembusan dengan amplitudo 8.0-30.0 mm dan lama gempa 39.8-74.43 detik. "
+          ],
+          "grafik": ""
+        },
+        "rekomendasi": "1. Potensi bahaya saat ini berupa guguran lava dan awanpanas pada sektor selatan-barat daya meliputi Sungai Boyong sejauh maksimal 5 km, Sungai Bedog, Krasak, Bebeng sejauh maksimal 7 km. Pada sektor tenggara meliputi Sungai Woro sejauh maksimal 3 km dan Sungai Gendol 5 km. Sedangkan lontaran material vulkanik bila terjadi letusan eksplosif dapat menjangkau radius 3 km dari puncak.\n2. Data pemantauan menunjukkan suplai magma masih berlangsung yang dapat memicu terjadinya awanpanas guguran di dalam daerah potensi bahaya.\n3. Masyarakat agar tidak melakukan kegiatan apapun di daerah potensi bahaya.\n4. Masyarakat agar mewaspadai bahaya lahar dan awanpanas guguran [ APG ] terutama saat terjadi hujan di seputar Gunung Merapi.\n5. Masyarakat agar mengantisipasi gangguan akibat abu vulkanik dari erupsi Gunung Merapi.\n6. Jika terjadi perubahan aktivitas yang signifikan, maka tingkat aktivitas Gunung Merapi akan segera ditinjau kembali."
+      },
+      "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/MER/MER/202612092400",
+      "share": {
+        "url": "https://magma.esdm.go.id/volcano/activity-report/90603225-cde1-448f-a2dd-0ff66517990c/detail",
+        "description": "Laporan 24 Jam Aktivitas Gunung Api Merapi. Tanggal 2026-12-09 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/90603225-cde1-448f-a2dd-0ff66517990c/detail",
+        "photo": "https://magma.vsi.esdm.go.id/img/ga/MER/MER202612092400.png"
+      }
+    },
+    {
+      "gunung_api": {
+        "code": "MER",
+        "nama": "Merapi",
+        "deskripsi": "Terletak di Kab/Kota Boyolali, Daerah Istimewa Yogyakarta dan Jawa Tengah dengan posisi geografis di Latitude -7.542°LU, Longitude 110.442°BT dan memiliki ketinggian 2968.0 mdpl",
+        "status": 3,
+        "koordinat": {
+          "latitude": -7.542,
+          "longitude": 110.442
+        },
+        "elevation": 2968
+      },
+      "laporan_terakhir": {
+        "noticenumber": "202612090000",
+        "tanggal": "2026-12-09",
+        "dibuat_oleh": "Yulianto#Suraji",
+        "visual": {
+          "deskripsi": "Gunung api terlihat jelas.  Teramati asap kawah utama berwarna putih dengan intensitas sedang tinggi sekitar 50 meter dari puncak. ",
+          "lainnya": "Teramati 5  kali guguran lava ke arah Barat Daya ( Kali Krasak , Kali Sat/Putih ) dengan jarak luncur maksimum 1.600 meter.",
+          "foto": "https://magma.vsi.esdm.go.id/img/ga/MER/MER202612090000.png"
+        },
+        "klimatologi": {
+          "deskripsi": "Cuaca cerah, angin lemah ke arah utara dan barat. Suhu udara sekitar 18.7-21.6&deg;C. Kelembaban 85.0-91.3%. "
+        },
+        "gempa": {
+          "deskripsi": [
+            "8 kali gempa Hybrid/Fase Banyak dengan amplitudo 2.0-15.0 mm, S-P 0.5-0.7 detik dan lama gempa 20.94-59.18 detik. ",
+            "4 kali gempa Hembusan dengan amplitudo 17.0-30.0 mm dan lama gempa 51.48-74.43 detik. ",
+            "11 kali gempa Guguran dengan amplitudo 1.0-1500.0 mm dan lama gempa 82.52-232.41 detik. "
+          ],
+          "grafik": ""
+        },
+        "rekomendasi": "1. Potensi bahaya saat ini berupa guguran lava dan awanpanas pada sektor selatan-barat daya meliputi Sungai Boyong sejauh maksimal 5 km, Sungai Bedog, Krasak, Bebeng sejauh maksimal 7 km. Pada sektor tenggara meliputi Sungai Woro sejauh maksimal 3 km dan Sungai Gendol 5 km. Sedangkan lontaran material vulkanik bila terjadi letusan eksplosif dapat menjangkau radius 3 km dari puncak.\n2. Data pemantauan menunjukkan suplai magma masih berlangsung yang dapat memicu terjadinya awanpanas guguran di dalam daerah potensi bahaya.\n3. Masyarakat agar tidak melakukan kegiatan apapun di daerah potensi bahaya.\n4. Masyarakat agar mewaspadai bahaya lahar dan awanpanas guguran [ APG ] terutama saat terjadi hujan di seputar Gunung Merapi.\n5. Masyarakat agar mengantisipasi gangguan akibat abu vulkanik dari erupsi Gunung Merapi.\n6. Jika terjadi perubahan aktivitas yang signifikan, maka tingkat aktivitas Gunung Merapi akan segera ditinjau kembali."
+      },
+      "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/MER/MER/202612090000",
+      "share": {
+        "url": "https://magma.esdm.go.id/volcano/activity-report/fd1b3c6b-13ce-4120-8816-6efae6c4d207/detail",
+        "description": "Laporan 6 Jam Aktivitas Gunung Api Merapi. Tanggal 2026-12-09 pukul 00:00-06:00 WIB. https://magma.esdm.go.id/volcano/activity-report/fd1b3c6b-13ce-4120-8816-6efae6c4d207/detail",
+        "photo": "https://magma.vsi.esdm.go.id/img/ga/MER/MER202612090000.png"
+      }
+    },
+    {
+      "gunung_api": {
+        "code": "MER",
+        "nama": "Merapi",
+        "deskripsi": "Terletak di Kab/Kota Boyolali, Daerah Istimewa Yogyakarta dan Jawa Tengah dengan posisi geografis di Latitude -7.542°LU, Longitude 110.442°BT dan memiliki ketinggian 2968.0 mdpl",
+        "status": 3,
+        "koordinat": {
+          "latitude": -7.542,
+          "longitude": 110.442
+        },
+        "elevation": 2968
+      },
+      "laporan_terakhir": {
+        "noticenumber": "202612081800",
+        "tanggal": "2026-12-08",
+        "dibuat_oleh": "Yulianto#Suratno",
+        "visual": {
+          "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Asap kawah nihil. ",
+          "lainnya": "Teramati 2 kali guguran lava ke arah Barat Daya (Kali Krasak  dan Kali Bebeng) dengan jarak luncur maksimum 1800 meter.",
+          "foto": "https://magma.vsi.esdm.go.id/img/ga/MER/MER202612081800.png"
+        },
+        "klimatologi": {
+          "deskripsi": "Cuaca berawan hingga mendung, angin tenang ke arah utara. Suhu udara sekitar 19.8-21.5&deg;C. Kelembaban 94.5%. "
+        },
+        "gempa": {
+          "deskripsi": [
+            "5 kali gempa Hybrid/Fase Banyak dengan amplitudo 2.0-15.0 mm, S-P 0.2-0.7 detik dan lama gempa 8.3-16.26 detik. ",
+            "30 kali gempa Guguran dengan amplitudo 2.0-23.0 mm dan lama gempa 36.06-158.45 detik. ",
+            "4 kali gempa Vulkanik Dangkal dengan amplitudo 3.0-53.0 mm dan lama gempa 10.39-21.3 detik. ",
+            "4 kali gempa Hembusan dengan amplitudo 22.0-40.0 mm dan lama gempa 51.56-76.2 detik. "
+          ],
+          "grafik": ""
+        },
+        "rekomendasi": "1. Potensi bahaya saat ini berupa guguran lava dan awanpanas pada sektor selatan-barat daya meliputi Sungai Boyong sejauh maksimal 5 km, Sungai Bedog, Krasak, Bebeng sejauh maksimal 7 km. Pada sektor tenggara meliputi Sungai Woro sejauh maksimal 3 km dan Sungai Gendol 5 km. Sedangkan lontaran material vulkanik bila terjadi letusan eksplosif dapat menjangkau radius 3 km dari puncak.\n2. Data pemantauan menunjukkan suplai magma masih berlangsung yang dapat memicu terjadinya awanpanas guguran di dalam daerah potensi bahaya.\n3. Masyarakat agar tidak melakukan kegiatan apapun di daerah potensi bahaya.\n4. Masyarakat agar mewaspadai bahaya lahar dan awanpanas guguran [ APG ] terutama saat terjadi hujan di seputar Gunung Merapi.\n5. Masyarakat agar mengantisipasi gangguan akibat abu vulkanik dari erupsi Gunung Merapi.\n6. Jika terjadi perubahan aktivitas yang signifikan, maka tingkat aktivitas Gunung Merapi akan segera ditinjau kembali."
+      },
+      "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/MER/MER/202612081800",
+      "share": {
+        "url": "https://magma.esdm.go.id/volcano/activity-report/ad8a6d57-3e23-45b0-ab86-49174ab50721/detail",
+        "description": "Laporan 6 Jam Aktivitas Gunung Api Merapi. Tanggal 2026-12-08 pukul 18:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/ad8a6d57-3e23-45b0-ab86-49174ab50721/detail",
+        "photo": "https://magma.vsi.esdm.go.id/img/ga/MER/MER202612081800.png"
+      }
+    },
+    {
+      "gunung_api": {
+        "code": "MER",
+        "nama": "Merapi",
+        "deskripsi": "Terletak di Kab/Kota Boyolali, Daerah Istimewa Yogyakarta dan Jawa Tengah dengan posisi geografis di Latitude -7.542°LU, Longitude 110.442°BT dan memiliki ketinggian 2968.0 mdpl",
+        "status": 3,
+        "koordinat": {
+          "latitude": -7.542,
+          "longitude": 110.442
+        },
+        "elevation": 2968
+      },
+      "laporan_terakhir": {
+        "noticenumber": "202612081200",
+        "tanggal": "2026-12-08",
+        "dibuat_oleh": "Yulianto#Suraji",
+        "visual": {
+          "deskripsi": "Gunung api tertutup Kabut 0-III.  Asap kawah nihil. ",
+          "lainnya": "-",
+          "foto": "https://magma.vsi.esdm.go.id/img/ga/MER/MER202612081200.png"
+        },
+        "klimatologi": {
+          "deskripsi": "Cuaca berawan hingga mendung, angin lemah ke arah timur. Suhu udara sekitar 19.5-23.36&deg;C. Kelembaban 90.0-99.0%. "
+        },
+        "gempa": {
+          "deskripsi": [
+            "19 kali gempa Hybrid/Fase Banyak dengan amplitudo 1.0-26.0 mm, S-P 0.5-0.7 detik dan lama gempa 10.37-48.1 detik. ",
+            "3 kali gempa Hembusan dengan amplitudo 19.0-26.0 mm dan lama gempa 56.14-60.88 detik. ",
+            "6 kali gempa Guguran dengan amplitudo 2.0-15.0 mm dan lama gempa 35.12-151.31 detik. ",
+            "9 kali gempa Vulkanik Dangkal dengan amplitudo 2.0-80.0 mm dan lama gempa 5.57-16.99 detik. "
+          ],
+          "grafik": ""
+        },
+        "rekomendasi": "1. Potensi bahaya saat ini berupa guguran lava dan awanpanas pada sektor selatan-barat daya meliputi Sungai Boyong sejauh maksimal 5 km, Sungai Bedog, Krasak, Bebeng sejauh maksimal 7 km. Pada sektor tenggara meliputi Sungai Woro sejauh maksimal 3 km dan Sungai Gendol 5 km. Sedangkan lontaran material vulkanik bila terjadi letusan eksplosif dapat menjangkau radius 3 km dari puncak.\n2. Data pemantauan menunjukkan suplai magma masih berlangsung yang dapat memicu terjadinya awanpanas guguran di dalam daerah potensi bahaya.\n3. Masyarakat agar tidak melakukan kegiatan apapun di daerah potensi bahaya.\n4. Masyarakat agar mewaspadai bahaya lahar dan awanpanas guguran [ APG ] terutama saat terjadi hujan di seputar Gunung Merapi.\n5. Masyarakat agar mengantisipasi gangguan akibat abu vulkanik dari erupsi Gunung Merapi.\n6. Jika terjadi perubahan aktivitas yang signifikan, maka tingkat aktivitas Gunung Merapi akan segera ditinjau kembali."
+      },
+      "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/MER/MER/202612081200",
+      "share": {
+        "url": "https://magma.esdm.go.id/volcano/activity-report/404e6469-1227-4a45-9b1c-01950ac03050/detail",
+        "description": "Laporan 6 Jam Aktivitas Gunung Api Merapi. Tanggal 2026-12-08 pukul 12:00-18:00 WIB. https://magma.esdm.go.id/volcano/activity-report/404e6469-1227-4a45-9b1c-01950ac03050/detail",
+        "photo": "https://magma.vsi.esdm.go.id/img/ga/MER/MER202612081200.png"
+      }
+    },
+    {
+      "gunung_api": {
+        "code": "MER",
+        "nama": "Merapi",
+        "deskripsi": "Terletak di Kab/Kota Boyolali, Daerah Istimewa Yogyakarta dan Jawa Tengah dengan posisi geografis di Latitude -7.542°LU, Longitude 110.442°BT dan memiliki ketinggian 2968.0 mdpl",
+        "status": 3,
+        "koordinat": {
+          "latitude": -7.542,
+          "longitude": 110.442
+        },
+        "elevation": 2968
+      },
+      "laporan_terakhir": {
+        "noticenumber": "202612080600",
+        "tanggal": "2026-12-08",
+        "dibuat_oleh": "Tri Mujiyanta#Tri Mujiyanta",
+        "visual": {
+          "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Teramati asap kawah utama berwarna putih dengan intensitas tebal tinggi sekitar 100 meter dari puncak. ",
+          "lainnya": "Nihil",
+          "foto": "https://magma.vsi.esdm.go.id/img/ga/MER/MER202612080600.png"
+        },
+        "klimatologi": {
+          "deskripsi": "Cuaca mendung, angin tenang ke arah timur. Suhu udara sekitar 24.4-27.3&deg;C. Kelembaban 94.0-96.8%. "
+        },
+        "gempa": {
+          "deskripsi": [
+            "15 kali gempa Hybrid/Fase Banyak dengan amplitudo 2.0-17.0 mm, S-P 0.2-0.5 detik dan lama gempa 9.55-65.39 detik. ",
+            "19 kali gempa Guguran dengan amplitudo 2.0-12.0 mm dan lama gempa 24.19-199.53 detik. ",
+            "3 kali gempa Hembusan dengan amplitudo 23.0-37.0 mm dan lama gempa 46.35-66.98 detik. "
+          ],
+          "grafik": ""
+        },
+        "rekomendasi": "1. Potensi bahaya saat ini berupa guguran lava dan awanpanas pada sektor selatan-barat daya meliputi Sungai Boyong sejauh maksimal 5 km, Sungai Bedog, Krasak, Bebeng sejauh maksimal 7 km. Pada sektor tenggara meliputi Sungai Woro sejauh maksimal 3 km dan Sungai Gendol 5 km. Sedangkan lontaran material vulkanik bila terjadi letusan eksplosif dapat menjangkau radius 3 km dari puncak.\n2. Data pemantauan menunjukkan suplai magma masih berlangsung yang dapat memicu terjadinya awanpanas guguran di dalam daerah potensi bahaya.\n3. Masyarakat agar tidak melakukan kegiatan apapun di daerah potensi bahaya.\n4. Masyarakat agar mewaspadai bahaya lahar dan awanpanas guguran [ APG ] terutama saat terjadi hujan di seputar Gunung Merapi.\n5. Masyarakat agar mengantisipasi gangguan akibat abu vulkanik dari erupsi Gunung Merapi.\n6. Jika terjadi perubahan aktivitas yang signifikan, maka tingkat aktivitas Gunung Merapi akan segera ditinjau kembali."
+      },
+      "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/MER/MER/202612080600",
+      "share": {
+        "url": "https://magma.esdm.go.id/volcano/activity-report/53542972-38d5-4c1e-a365-1d868fdca2d0/detail",
+        "description": "Laporan 6 Jam Aktivitas Gunung Api Merapi. Tanggal 2026-12-08 pukul 06:00-12:00 WIB. https://magma.esdm.go.id/volcano/activity-report/53542972-38d5-4c1e-a365-1d868fdca2d0/detail",
+        "photo": "https://magma.vsi.esdm.go.id/img/ga/MER/MER202612080600.png"
+      }
+    },
+    {
+      "gunung_api": {
+        "code": "MER",
+        "nama": "Merapi",
+        "deskripsi": "Terletak di Kab/Kota Boyolali, Daerah Istimewa Yogyakarta dan Jawa Tengah dengan posisi geografis di Latitude -7.542°LU, Longitude 110.442°BT dan memiliki ketinggian 2968.0 mdpl",
+        "status": 3,
+        "koordinat": {
+          "latitude": -7.542,
+          "longitude": 110.442
+        },
+        "elevation": 2968
+      },
+      "laporan_terakhir": {
+        "noticenumber": "202612082400",
+        "tanggal": "2026-12-08",
+        "dibuat_oleh": "Yulianto#Suratno",
+        "visual": {
+          "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Teramati asap kawah utama berwarna putih dengan intensitas tebal tinggi sekitar 100 meter dari puncak. ",
+          "lainnya": "Teramati 2 kali guguran lava ke arah Barat Daya (Kali Krasak  dan Kali Bebeng) dengan jarak luncur maksimum 1800 meter.",
+          "foto": "https://magma.vsi.esdm.go.id/img/ga/MER/MER202612081800.png"
+        },
+        "klimatologi": {
+          "deskripsi": "Cuaca cerah hingga berawan, angin tenang hingga lemah ke arah timur dan utara. Suhu udara sekitar 19.5-27.3&deg;C. Kelembaban 90.0-99.0%. "
+        },
+        "gempa": {
+          "deskripsi": [
+            "67 kali gempa Guguran dengan amplitudo 2.0-23.0 mm dan lama gempa 24.19-199.53 detik. ",
+            "51 kali gempa Hybrid/Fase Banyak dengan amplitudo 1.0-26.0 mm, S-P 0.2-0.7 detik dan lama gempa 8.3-65.39 detik. ",
+            "21 kali gempa Vulkanik Dangkal dengan amplitudo 2.0-80.0 mm dan lama gempa 5.57-68.97 detik. ",
+            "14 kali gempa Hembusan dengan amplitudo 19.0-40.0 mm dan lama gempa 33.84-76.2 detik. "
+          ],
+          "grafik": ""
+        },
+        "rekomendasi": "1. Potensi bahaya saat ini berupa guguran lava dan awanpanas pada sektor selatan-barat daya meliputi Sungai Boyong sejauh maksimal 5 km, Sungai Bedog, Krasak, Bebeng sejauh maksimal 7 km. Pada sektor tenggara meliputi Sungai Woro sejauh maksimal 3 km dan Sungai Gendol 5 km. Sedangkan lontaran material vulkanik bila terjadi letusan eksplosif dapat menjangkau radius 3 km dari puncak.\n2. Data pemantauan menunjukkan suplai magma masih berlangsung yang dapat memicu terjadinya awanpanas guguran di dalam daerah potensi bahaya.\n3. Masyarakat agar tidak melakukan kegiatan apapun di daerah potensi bahaya.\n4. Masyarakat agar mewaspadai bahaya lahar dan awanpanas guguran [ APG ] terutama saat terjadi hujan di seputar Gunung Merapi.\n5. Masyarakat agar mengantisipasi gangguan akibat abu vulkanik dari erupsi Gunung Merapi.\n6. Jika terjadi perubahan aktivitas yang signifikan, maka tingkat aktivitas Gunung Merapi akan segera ditinjau kembali."
+      },
+      "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/MER/MER/202612082400",
+      "share": {
+        "url": "https://magma.esdm.go.id/volcano/activity-report/63aae8b1-bb39-4240-a83e-82105485a478/detail",
+        "description": "Laporan 24 Jam Aktivitas Gunung Api Merapi. Tanggal 2026-12-08 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/63aae8b1-bb39-4240-a83e-82105485a478/detail",
+        "photo": "https://magma.vsi.esdm.go.id/img/ga/MER/MER202612081800.png"
+      }
+    }
+  ],
+  "links": {
+    "first": "https://vsi.esdm.go.id/data/api/v2/volcano/var/MER?page=1",
+    "last": "https://vsi.esdm.go.id/data/api/v2/volcano/var/MER?page=733",
+    "prev": null,
+    "next": "https://vsi.esdm.go.id/data/api/v2/volcano/var/MER?page=2"
+  },
+  "meta": {
+    "from": 1,
+    "path": "https://vsi.esdm.go.id/data/api/v2/volcano/var/MER",
+    "to": 15,
+    "total": 10995,
+    "current_page": 1,
+    "last_page": 733,
+    "per_page": 15
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "keterangan": "DATA CONTOH untuk demo. Data penampungan ternak tidak tersedia di MAGMA API dan harus diganti dengan data resmi dari dinas peternakan atau BPBD.",
+  "penampungan": [
+    {"id": 1, "nama": "Penampungan Ternak Desa Contoh", "lat": -7.6500, "lng": 110.4200, "kapasitas_ekor": 150, "kontak": "0812xxxxxxx"},
+    {"id": 2, "nama": "Penampungan Contoh Lapangan Utara", "lat": -7.5720, "lng": 110.4600, "kapasitas_ekor": 80, "kontak": "0812xxxxxxx"},
+    {"id": 3, "nama": "Penampungan Contoh Balai Desa Timur", "lat": -7.6080, "lng": 110.5250, "kapasitas_ekor": 120, "kontak": "0812xxxxxxx"}
+  ]
+}

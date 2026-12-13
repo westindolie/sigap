@@ -1,0 +1,94 @@
+{
+  "success": true,
+  "data": {
+    "total": 7,
+    "offset": 0,
+    "limit": 10,
+    "data": [
+      {
+        "id": "SMR:GLD1:CCTV:0",
+        "volcano_code": "SMR",
+        "volcano_name": "Semeru",
+        "station": "GLD1",
+        "sensor": "CCTV",
+        "hit": 1386,
+        "captured_at": "2026-12-12T05:45:23Z",
+        "urls": [
+          "https://vsi.esdm.go.id/outpost-hub/visual-images/render/2026-12-12_12-45-23_192.jpg"
+        ]
+      },
+      {
+        "id": "SMR:GLD2:CCTV:0",
+        "volcano_code": "SMR",
+        "volcano_name": "Semeru",
+        "station": "GLD2",
+        "sensor": "CCTV",
+        "hit": 1504,
+        "captured_at": "2026-12-12T05:45:50Z",
+        "urls": [
+          "https://vsi.esdm.go.id/outpost-hub/visual-images/render/2026-12-12_12-45-50_408.jpg"
+        ]
+      },
+      {
+        "id": "SMR:LANA:CCTV:0",
+        "volcano_code": "SMR",
+        "volcano_name": "Semeru",
+        "station": "LANA",
+        "sensor": "CCTV",
+        "hit": 1466,
+        "captured_at": "2026-12-12T05:45:22Z",
+        "urls": [
+          "https://vsi.esdm.go.id/outpost-hub/visual-images/render/2026-12-12_12-45-22_034.jpg"
+        ]
+      },
+      {
+        "id": "SMR:LEKR:CCTV:0",
+        "volcano_code": "SMR",
+        "volcano_name": "Semeru",
+        "station": "LEKR",
+        "sensor": "CCTV",
+        "hit": 1585,
+        "captured_at": "2026-12-12T05:45:52Z",
+        "urls": [
+          "https://vsi.esdm.go.id/outpost-hub/visual-images/render/2026-12-12_12-45-52_413.jpg"
+        ]
+      },
+      {
+        "id": "SMR:PSMR:CCTV:0",
+        "volcano_code": "SMR",
+        "volcano_name": "Semeru",
+        "station": "PSMR",
+        "sensor": "CCTV",
+        "hit": 1482,
+        "captured_at": "2026-12-12T05:45:04Z",
+        "urls": [
+          "https://vsi.esdm.go.id/outpost-hub/visual-images/render/2026-12-12_12-45-04_294.jpg"
+        ]
+      },
+      {
+        "id": "SMR:PSMR:CCTV:1",
+        "volcano_code": "SMR",
+        "volcano_name": "Semeru",
+        "station": "PSMR",
+        "sensor": "CCTV",
+        "hit": 1537,
+        "captured_at": "2026-12-12T05:44:48Z",
+        "urls": [
+          "https://vsi.esdm.go.id/outpost-hub/visual-images/render/2026-12-12_12-44-48_280.jpg"
+        ]
+      },
+      {
+        "id": "SMR:SRTI:CCTV:0",
+        "volcano_code": "SMR",
+        "volcano_name": "Semeru",
+        "station": "SRTI",
+        "sensor": "CCTV",
+        "hit": 1116,
+        "captured_at": "2026-12-12T05:45:34Z",
+        "urls": [
+          "https://vsi.esdm.go.id/outpost-hub/visual-images/render/2026-12-12_12-45-34_964.jpg"
+        ]
+      }
+    ]
+  }
+}

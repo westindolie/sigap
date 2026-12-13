@@ -1,0 +1,39 @@
+# rahasia
+.env
+.env.*
+!.env.example
+.login-state.json
+.vercel/
+local.properties
+key.properties
+*.jks
+*.keystore
+# hasil build dan file besar (APK ada di GitHub Releases)
+dist/
+build/
+.dart_tool/
+.flutter-plugins-dependencies
+node_modules/
+*.log
+video-script/rek/
+video-script/out/
+video-script/__pycache__/
+__pycache__/
+# lokal
+.claude/
+_arsip/
+SURAT-PENGALIHAN-HAK.md
+# hanya lokal (tidak perlu di repo)
+video-script/
+DEMO-VIDEO.md
+sigap-preview/
+PRD SIGAP.pdf
+REVISI-PRD.md
+sigap_app/web/
+sigap-api/scripts/capture-*.mjs
+sigap-api/samples/my-location-raw2.json
+sigap-api/samples/status-date.json
+sigap-api/samples/visual-all.json
+sigap-api/samples/visual-LEW.json
+sigap-api/samples/visual-o*.json
+sigap-api/samples/visual-p2.json

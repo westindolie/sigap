@@ -1,0 +1,102 @@
+{
+  "version": "1.0",
+  "danger_keywords": [
+    "roboh", "rubuh", "ambruk", "tumbang", "terkapar", "pingsan",
+    "tidak * berdiri", "tidak * bangun", "tidak * bangkit",
+    "kejang", "kelojotan", "sawan",
+    "luka bakar", "terbakar", "melepuh", "awan panas", "lahar",
+    "patah", "lumpuh", "buta",
+    "terjebak", "tertimbun", "sekarat"
+  ],
+  "keyword_router": {
+    "mati_hilang": ["mati", "hilang", "bangkai", "kubur", "mayat", "lenyap"],
+    "ternak": ["sakit", "lemas", "lesu", "melamun", "diare", "mencret", "kotoran", "encer", "batuk", "sesak", "napas", "nafas", "mata", "kulit", "luka", "pincang", "demam", "mulut", "gigi", "bulu", "rontok", "liur", "lidah", "kunyah", "ngunyah", "nafsu", "terengah", "anak", "pedet", "cempe"],
+    "pakan_air": ["pakan", "rumput", "hijauan", "jerami", "konsentrat", "dedak", "air", "minum", "haus", "stok", "gudang", "makanan", "tandon"],
+    "kandang": ["kandang", "atap", "bocor", "naungan", "dinding", "pagar", "kabur", "kotor", "bersih", "lantai", "desinfektan", "kapur", "rusak"],
+    "evakuasi": ["evakuasi", "ngungsi", "mengungsi", "pengungsian", "pindah", "angkut", "truk", "mobil", "pikap", "rute", "jalur", "kumpul", "penampungan", "surat", "tanda", "didata"]
+  },
+  "phrase_router": {
+    "ternak": ["tidak mau makan", "tidak nafsu makan", "susah makan", "sulit mengunyah"],
+    "pakan_air": ["air minum", "stok pakan"],
+    "evakuasi": ["titik kumpul", "alat angkut"]
+  },
+  "topics": {
+    "ternak": {
+      "label": "Ternak",
+      "icon": "pets",
+      "ask_species": true,
+      "ask_age": true,
+      "questions": [
+        {"id": "t_roboh", "text": "Ternak roboh atau tidak bisa berdiri?", "yes": "darurat", "short": "roboh atau tidak bisa berdiri", "src": ["P:SOP-evakuasi-mandiri", "P-12"], "card": "card_darurat"},
+        {"id": "t_kejang", "text": "Ternak kejang?", "yes": "darurat", "short": "kejang", "src": ["U:fluorosis", "U-05"], "card": "card_darurat"},
+        {"id": "t_luka_bakar", "text": "Ada luka bakar karena erupsi?", "yes": "darurat", "short": "luka bakar", "src": ["P:SOP-pemulihan", "P-22"], "card": "card_darurat"},
+        {"id": "t_patah", "text": "Kaki, pinggul, atau punggung tampak patah, atau ternak lumpuh?", "yes": "darurat", "short": "patah atau lumpuh", "src": ["P:SOP-evakuasi-mandiri", "P-12"], "card": "card_darurat"},
+        {"id": "t_tidak_makan", "text": "Tidak mau makan, terlihat melamun, atau kotorannya berair?", "yes": "tindak", "short": "tidak mau makan, melamun, atau kotoran berair", "src": ["P:SOP-penampungan-4e", "P-15"], "card": "card_pisahkan_sakit"},
+        {"id": "t_mulut", "text": "Ada luka di hidung atau mulut, bulu rontok di sekitar mulut, atau sulit mengunyah?", "yes": "tindak", "short": "luka di mulut atau sulit mengunyah", "src": ["U:fluorosis", "U-05"], "card": "card_pisahkan_sakit"},
+        {"id": "t_stres_panas", "text": "Napas terengah-engah, keluar air liur, atau lidah menjulur?", "yes": "pantau", "short": "napas terengah-engah", "src": ["P:SOP-penampungan-4c", "P-14"], "card": "card_stres_panas"},
+        {"id": "t_iritasi", "text": "Mata atau kulit tampak teriritasi abu?", "yes": "pantau", "short": "mata atau kulit teriritasi abu", "src": ["U-02"], "card": "card_cek_ulang"},
+        {"id": "t_batuk", "text": "Batuk atau sesak napas karena abu?", "yes": "pantau", "short": "batuk atau sesak karena abu", "src": ["U-02"], "card": "card_cek_ulang"}
+      ],
+      "cards": {"darurat": ["card_darurat"], "aman": ["card_cek_ulang"]}
+    },
+    "kandang": {
+      "label": "Kandang",
+      "icon": "home",
+      "auto": [
+        {"id": "k_zona_awas", "when": "in_zone && level == 4", "status": "darurat", "short": "status Awas dan kandang di zona bahaya", "src": ["P:SOP-evakuasi-mandiri", "R:pasal-11", "P-07"], "card": "card_keselamatan"}
+      ],
+      "questions": [
+        {"id": "k_atap", "text": "Atap atau naungan rusak, sehingga ternak tidak terlindung dari panas dan hujan?", "yes": "tindak", "short": "atap atau naungan rusak", "src": ["P:SOP-penampungan-5b", "P-16"], "card": "card_perbaiki_naungan"},
+        {"id": "k_kabur", "text": "Kandang tidak kuat, sehingga ternak bisa kabur?", "yes": "tindak", "short": "kandang tidak kuat", "src": ["P:SOP-penampungan-5b", "P-16"], "card": "card_perbaiki_naungan"},
+        {"id": "k_kotor", "text": "Kandang, tempat pakan, atau tempat minum kotor atau tertutup abu?", "yes": "pantau", "short": "kandang atau tempat pakan tertutup abu", "src": ["P:SOP-penampungan-6", "P-18", "U-12"], "card": "card_bersihkan_kandang"},
+        {"id": "k_pisah", "text": "Belum ada tempat untuk memisahkan ternak yang sakit?", "yes": "pantau", "short": "belum ada tempat memisahkan ternak sakit", "src": ["P:SOP-penampungan-4e", "R:pasal-18"], "card": "card_pisahkan_sakit"}
+      ],
+      "cards": {"darurat": ["card_keselamatan"], "aman": ["card_bersihkan_kandang"]}
+    },
+    "pakan_air": {
+      "label": "Pakan dan air",
+      "icon": "water",
+      "questions": [
+        {"id": "p_tidak_minum", "text": "Ternak tidak bisa minum, atau air minum habis?", "yes": "tindak", "short": "air minum habis", "src": ["P:SOP-penampungan-4a", "P-14"], "card": "card_air_bersih"},
+        {"id": "p_air_abu", "text": "Air minum tercampur abu?", "yes": "tindak", "short": "air minum tercampur abu", "src": ["U-01", "R:pasal-28"], "card": "card_air_bersih"},
+        {"id": "p_rumput_abu", "text": "Ternak makan rumput atau pakan yang tertutup abu?", "yes": "tindak", "short": "makan rumput tertutup abu", "src": ["U-04", "U-07"], "card": "card_rumput_abu"},
+        {"id": "p_tempat_terbuka", "text": "Tempat pakan terbuka saat abu masih turun?", "yes": "pantau", "short": "tempat pakan terbuka", "src": ["U-07"], "card": "card_pakan_tertutup"},
+        {"id": "p_stok_habis", "text": "Stok pakan kering yang tersimpan tertutup hampir habis?", "yes": "pantau", "short": "stok pakan kering hampir habis", "src": ["R:pasal-8", "R:pasal-28", "U-08"], "card": "card_pakan_tertutup"}
+      ],
+      "cards": {"aman": ["card_pakan_tertutup"]}
+    },
+    "evakuasi": {
+      "label": "Evakuasi",
+      "icon": "truck",
+      "mode": "checklist",
+      "auto": [
+        {"id": "e_zona_awas", "when": "in_zone && level == 4", "status": "darurat", "short": "status Awas dan kandang di zona bahaya", "src": ["P:SOP-evakuasi-mandiri", "R:pasal-11", "P-07"], "card": "card_keselamatan"}
+      ],
+      "questions": [
+        {"id": "e_titik_kumpul", "text": "Sudah tahu titik kumpul ternak?", "short": "titik kumpul", "src": ["P:SOP-evakuasi-mandiri", "P-08"]},
+        {"id": "e_rute", "text": "Sudah tahu rute evakuasi?", "short": "rute evakuasi", "src": ["P-08", "R:pasal-9"]},
+        {"id": "e_data", "text": "Ternak sudah didata dan ditandai?", "short": "pendataan dan penanda ternak", "src": ["P-08", "P-13"]},
+        {"id": "e_kondisi", "text": "Kondisi ternak sudah dicek sebelum diangkut?", "short": "cek kondisi ternak", "src": ["P-08"], "goto": "ternak"},
+        {"id": "e_angkut", "text": "Sudah ada alat angkut yang sesuai?", "short": "alat angkut", "src": ["P-08"]},
+        {"id": "e_surat", "text": "Surat keterangan kepemilikan ternak sudah disiapkan?", "short": "surat kepemilikan ternak", "src": ["P-08"]}
+      ],
+      "cards": {"darurat": ["card_keselamatan"], "belum_siap": ["card_persiapan_evakuasi"], "aman": ["card_evakuasi_jalan"]}
+    },
+    "mati_hilang": {
+      "label": "Ternak mati atau hilang",
+      "icon": "report",
+      "mode": "choice",
+      "ask_species": true,
+      "choices": [
+        {"id": "mati", "label": "Mati", "status": "tindak", "short": "ternak mati", "src": ["R:pasal-15-17", "P-19"], "card": "card_mati_hilang"},
+        {"id": "hilang", "label": "Hilang", "status": "tindak", "short": "ternak hilang", "src": ["R:pasal-29", "R-14"], "card": "card_mati_hilang"}
+      ],
+      "cards": {}
+    }
+  },
+  "rules": {
+    "pantau_to_tindak": 3,
+    "repeat_window_days": 21,
+    "followup_days": [1, 3, 7, 10, 14, 21]
+  }
+}

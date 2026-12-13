@@ -1,0 +1,46 @@
+name: sigap_app
+description: "SIGAP: Sistem Informasi Gunung Api untuk Peternak. Peringatan dini dan evakuasi ternak berbasis MAGMA API."
+publish_to: 'none'
+version: 1.5.3+15
+
+environment:
+  sdk: ^3.14.3
+
+dependencies:
+  dio: ^5.11.1
+  flutter:
+    sdk: flutter
+  flutter_local_notifications: ^23.0.4
+  flutter_map: ^8.4.0
+  flutter_riverpod: ^3.5.0
+  geolocator: ^14.2.0
+  intl: ^0.20.3
+  latlong2: ^0.10.1
+  path: ^1.9.1
+  sqflite: ^2.4.6
+  timezone: ^0.11.2
+  url_launcher: ^6.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/fallback.json
+    - assets/shelters.json
+    - assets/ai/checks.json
+    - assets/ai/cards.json
+    - assets/foto/
+  fonts:
+    - family: Lexend
+      fonts:
+        - asset: assets/fonts/Lexend-400.ttf
+          weight: 400
+        - asset: assets/fonts/Lexend-500.ttf
+          weight: 500
+        - asset: assets/fonts/Lexend-600.ttf
+          weight: 600
+        - asset: assets/fonts/Lexend-700.ttf
+          weight: 700

@@ -1,0 +1,31 @@
+[
+  {"name": "Ternak roboh", "topic": "ternak", "yes": ["t_roboh"], "expect": "darurat", "src": "[P] SOP Evakuasi Mandiri, tindakan darurat"},
+  {"name": "Kejang, peternak tidak yakin", "topic": "ternak", "unknown": ["t_kejang"], "expect": "darurat", "src": "[U] fluorosis; tidak tahu pada tanda darurat = ya"},
+  {"name": "Tidak mau makan dan melamun", "topic": "ternak", "yes": ["t_tidak_makan"], "expect": "tindak", "src": "[P] SOP Penampungan poin 4e"},
+  {"name": "Napas terengah-engah, ternak dewasa", "topic": "ternak", "yes": ["t_stres_panas"], "expect": "pantau", "src": "[P] SOP Penampungan poin 4c"},
+  {"name": "Tanpa tanda, ternak muda", "topic": "ternak", "age": "anak", "expect": "pantau", "src": "[U] ternak muda lebih rentan"},
+
+  {"name": "Awas dan kandang di zona bahaya", "topic": "kandang", "level": 4, "in_zone": true, "expect": "darurat", "src": "[P] SOP Evakuasi, [R] Pasal 11"},
+  {"name": "Atap rusak", "topic": "kandang", "yes": ["k_atap"], "expect": "tindak", "src": "[P] SOP Penampungan poin 5b"},
+  {"name": "Kandang tertutup abu", "topic": "kandang", "yes": ["k_kotor"], "expect": "pantau", "src": "[P] SOP Penampungan poin 6, [U]"},
+  {"name": "Kandang baik", "topic": "kandang", "expect": "aman", "src": "[P] SOP Penampungan poin 5b"},
+  {"name": "Siaga di zona, kandang tidak kuat", "topic": "kandang", "level": 3, "in_zone": true, "yes": ["k_kabur"], "expect": "tindak", "src": "[P] SOP Penampungan poin 5b; override hanya saat Awas"},
+
+  {"name": "Air minum tercampur abu", "topic": "pakan_air", "yes": ["p_air_abu"], "expect": "tindak", "src": "[U], [R] Pasal 28"},
+  {"name": "Tempat pakan terbuka", "topic": "pakan_air", "yes": ["p_tempat_terbuka"], "expect": "pantau", "src": "[U]"},
+  {"name": "Pakan dan air baik", "topic": "pakan_air", "expect": "aman", "src": "[R] Pasal 28"},
+  {"name": "Stok pakan hampir habis lagi", "topic": "pakan_air", "yes": ["p_stok_habis"], "previous": ["p_stok_habis"], "expect": "tindak", "src": "[R] Pasal 8 dan 28, [U] dampak belakangan"},
+  {"name": "Tidak yakin air bercampur abu", "topic": "pakan_air", "unknown": ["p_air_abu"], "expect": "pantau", "src": "[U]; tidak tahu = cek ulang"},
+
+  {"name": "Semua persiapan ada", "topic": "evakuasi", "yes_all": true, "expect": "aman", "src": "[P] SOP Evakuasi Ternak Mandiri"},
+  {"name": "Belum tahu rute, Waspada", "topic": "evakuasi", "yes_all": true, "no": ["e_rute"], "level": 2, "expect": "pantau", "not_ready": ["rute evakuasi"], "src": "[P] SOP Evakuasi Ternak Mandiri"},
+  {"name": "Belum ada alat angkut, Siaga", "topic": "evakuasi", "yes_all": true, "no": ["e_angkut"], "level": 3, "expect": "tindak", "src": "[P] SOP Evakuasi Ternak Mandiri"},
+  {"name": "Awas dan kandang di zona bahaya", "topic": "evakuasi", "level": 4, "in_zone": true, "expect": "darurat", "src": "[P] SOP Evakuasi, [R] Pasal 11"},
+  {"name": "Kondisi ternak belum dicek", "topic": "evakuasi", "yes_all": true, "no": ["e_kondisi"], "expect": "pantau", "goto": ["ternak"], "src": "[P] SOP Evakuasi Ternak Mandiri"},
+
+  {"name": "Ternak mati", "topic": "mati_hilang", "choice": "mati", "expect": "tindak", "src": "[R] Pasal 15-17"},
+  {"name": "Ternak hilang", "topic": "mati_hilang", "choice": "hilang", "expect": "tindak", "src": "[R] Pasal 29"},
+  {"name": "Ternak mati saat Awas", "topic": "mati_hilang", "choice": "mati", "level": 4, "in_zone": true, "expect": "tindak", "src": "[R] Pasal 15-17"},
+  {"name": "Ternak hilang saat Siaga", "topic": "mati_hilang", "choice": "hilang", "level": 3, "expect": "tindak", "src": "[R] Pasal 29"},
+  {"name": "Ternak mati, kandang aman", "topic": "mati_hilang", "choice": "mati", "level": 1, "expect": "tindak", "src": "[R] Pasal 15-17"}
+]

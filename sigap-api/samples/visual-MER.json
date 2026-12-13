@@ -1,0 +1,9 @@
+{
+  "success": true,
+  "data": {
+    "total": 0,
+    "offset": 0,
+    "limit": 10,
+    "data": []
+  }
+}

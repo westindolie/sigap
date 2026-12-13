@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+  <identifier>2026SMR2346</identifier>
+  <sender>magma.esdm.go.id</sender>
+  <sent>2026-12-13T13:14:00+07:00</sent>
+  <status>Actual</status>
+  <msgType>Alert</msgType>
+  <scope>Public</scope>
+  <info>
+    <language>en-US</language>
+    <category>Geo</category>
+    <event>Volcanic Ash</event>
+    <urgency>Expected</urgency>
+    <severity>Severe</severity>
+    <certainty>Observed</certainty>
+    <effective>2026-12-13T13:14:00+07:00</effective>
+    <expires>2026-12-13T19:14:00+07:00</expires>
+    <senderName>PVMBG / MAGMA Indonesia</senderName>
+    <headline>Semeru — Volcanic Ash — ORANGE</headline>
+    <description>Eruption with volcanic ash cloud at 0614 UTC (1314 local). Best estimate of ash-cloud top is around 14003 FT (4376 M) above sea level or 2240 FT (700 M) above summit. May be higher than what can be observed clearly. Source of height data: ground observer. Ash cloud moving to northwest.</description>
+    <web>https://magma.esdm.go.id/volcano/vona/issued/2026SMR2346/detail</web>
+    <parameter>
+      <valueName>notice_number</valueName>
+      <value>2026SMR2346</value>
+    </parameter>
+    <parameter>
+      <valueName>aviation_color_code</valueName>
+      <value>ORANGE</value>
+    </parameter>
+    <parameter>
+      <valueName>previous_color_code</valueName>
+      <value>ORANGE</value>
+    </parameter>
+    <parameter>
+      <valueName>ash_height_m</valueName>
+      <value>700</value>
+    </parameter>
+    <parameter>
+      <valueName>ash_color</valueName>
+      <value>Putih, Kelabu</value>
+    </parameter>
+    <parameter>
+      <valueName>ash_direction</valueName>
+      <value>Barat Laut</value>
+    </parameter>
+    <parameter>
+      <valueName>ash_intensity</valueName>
+      <value>Tebal</value>
+    </parameter>
+    <parameter>
+      <valueName>amplitude_mm</valueName>
+      <value>10.0</value>
+    </parameter>
+    <parameter>
+      <valueName>duration_s</valueName>
+      <value>63.0</value>
+    </parameter>
+    <area>
+      <areaDesc>Semeru (Lumajang, Malang, Jawa Timur)</areaDesc>
+      <circle>-8.108000,112.920000 10</circle>
+      <geocode>
+        <valueName>smithsonian</valueName>
+        <value>263300</value>
+      </geocode>
+    </area>
+  </info>
+</alert>
